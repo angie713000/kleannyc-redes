@@ -7,3 +7,7 @@ El avance (casillas, estado y notas de cada publicación) se guarda en Firestore
 ## Horarios y videos (27 nov 2026)
 
 Horas en hora de Nueva York: Instagram 13:00, Facebook 12:00, LinkedIn 12:00, Google Business 09:30 y TikTok 18:00 (solo videos). Se eligieron con los estudios de 2026 de Sprout Social y Buffer y se revisan con los datos de Metricool. Los videos salen como Reels en Instagram y Facebook, con la misma pantalla final y sin música en el archivo; el sonido en tendencia se aplica al programar. El PDF de la parrilla no se regeneró con este cambio.
+
+## Contenido día por día
+
+Textos de cada pieza y revisión de coherencia con la web: [CONTENIDO.md](CONTENIDO.md) (27 nov 2026).
