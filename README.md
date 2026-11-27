@@ -13,3 +13,5 @@ Horas en hora de Nueva York: Instagram 13:00, Facebook 12:00, LinkedIn 12:00, Go
 Textos de cada pieza y revisión de coherencia con la web: [CONTENIDO.md](CONTENIDO.md) (27 nov 2026).
 
 Plan de 30 días para conseguir clientes: [PLAN-30-DIAS.md](PLAN-30-DIAS.md).
+
+Pestaña "Prompts" en la página (index.html): prompts de imágenes y videos con la línea gráfica de la marca, texto en pantalla incluido, entrevistas y material real.

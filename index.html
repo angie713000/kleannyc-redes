@@ -67,8 +67,21 @@ dialog button{font:inherit;font-weight:600;padding:8px 16px;border-radius:99px;b
 .goal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}.goal b{font-family:var(--hf);font-size:30px;color:#fff;display:block;line-height:1.1}.goal span{font-size:12.5px;color:#C9D3E2}
 footer{padding:30px 0;color:var(--mute);font-size:13px}
 
-.lev.paid .n{color:var(--navy)}.goal b{font-family:var(--hf)}</style></head><body>
-<nav><div class="wrap"><b id="brand"></b><a href="#resumen">Resumen</a><a href="#brief">Brief</a><a href="#publico">Público</a><a href="#redes">Redes</a><a href="#estrategia">Estrategia</a><a href="#plan">Plan 90 días</a><a href="#calendario">Calendario</a><a href="#pendientes">Pendientes</a><span id="sync">Guardado en este navegador</span></div></nav>
+.lev.paid .n{color:var(--navy)}.goal b{font-family:var(--hf)}
+/* prompts */
+.brandg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0 14px}
+.bsw{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}.bsw i{display:block;height:56px}.bsw div{padding:8px 10px;font-size:12.5px}.bsw b{display:block;font-size:13px}
+.ptag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:var(--gold2);color:var(--navy);margin:0 6px 6px 0}
+.ptag.vid{background:#DCEBFF;color:#0b4a94}.ptag.reel{background:#F6E3F0;color:#7c2a5f}.ptag.real{background:#FFF3D6;color:#7a5a00}.ptag.done{background:var(--navy);color:#fff}
+.pcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+.pcard .hd{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}.pcard .hd .dt{font-family:var(--hf);font-size:26px;font-weight:700;color:var(--navy);min-width:86px}.pcard .hd h3{font-size:20px;margin:0}
+.pp{margin:12px 0}.pp .pt{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:5px}.pp .pl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.pp .bt{display:flex;gap:10px;align-items:center}.pp .cb{padding:6px 14px;border-radius:99px;border:1px solid var(--navy2);background:#fff;color:var(--navy2);font:inherit;font-size:13px;font-weight:600;cursor:pointer}.pp .cb:hover{background:var(--gold2)}
+.pp label{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--mute);cursor:pointer}
+.pp pre{margin:0;white-space:pre-wrap;word-wrap:break-word;background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-family:var(--bf);font-size:13.5px;line-height:1.5;user-select:text}
+.pnote{background:#FFF3D6;color:#7a5a00;border-radius:9px;padding:8px 12px;font-size:13.5px;margin-top:10px}
+</style></head><body>
+<nav><div class="wrap"><b id="brand"></b><a href="#resumen">Resumen</a><a href="#brief">Brief</a><a href="#publico">Público</a><a href="#redes">Redes</a><a href="#estrategia">Estrategia</a><a href="#plan">Plan 90 días</a><a href="#calendario">Calendario</a><a href="#prompts">Prompts</a><a href="#pendientes">Pendientes</a><span id="sync">Guardado en este navegador</span></div></nav>
 <header><div class="wrap"><div class="kick">Estrategia de redes sociales</div><h1 id="h1"></h1><p class="sub">Estrategia de marketing y parrilla de contenido</p><div class="chips" id="chips"></div>
 <div class="period"><small>PERIODO DE PUBLICACIÓN</small><b>23 de noviembre – 20 de diciembre de 2026</b><small>7 días a la semana · una red distinta cada día</small></div></div></header>
 <section id="resumen"><div class="wrap"><div class="kick">Resumen ejecutivo</div><h2>Las cuatro decisiones clave</h2><p class="lead" id="sumlead"></p><div class="grid g4" id="cards"></div>
@@ -87,6 +100,23 @@ footer{padding:30px 0;color:var(--mute);font-size:13px}
 <div class="grid g2" style="margin-top:14px"><div class="card dark"><div class="lab">Metas de partida a 90 días</div><p style="margin:0;color:var(--gold2);font-size:13px" id="goalsnote"></p><div class="goal" id="goals"></div></div><div class="card soft"><h3>Rutina semanal</h3><ul class="dots" id="routine"></ul></div></div></div></section>
 <section id="calendario"><div class="wrap"><div class="kick">Parrilla de contenido</div><h2>Calendario interactivo</h2><p class="lead">Filtre por red o formato. Toque una publicación para ver el detalle y dejar notas; el botón inferior cambia su estado.</p>
 <div class="prog"><span style="font-size:13px;color:var(--mute)">Publicadas</span><div class="bar"><i id="pubbar" style="width:0"></i></div><b id="pubtxt">0/28</b></div><div class="tools" id="tools"></div><div id="weeks"></div></div></section>
+<section id="prompts"><div class="wrap"><div class="kick">Producción</div><h2>Prompts de imágenes y videos</h2>
+<p class="lead">Un prompt por cada imagen y video de la parrilla (28 nov – 20 dic) y los Reels virales 2 a 8. Cada prompt ya trae la escena, el texto exacto en pantalla, la tipografía, los colores y el estilo de la marca. Se copia y se pega tal cual. Usted genera las piezas, yo las edito: recorte vertical, ajustes, subtítulos y la misma pantalla final, sin música.</p>
+<div class="card" style="border-color:var(--gold)"><div class="lab">Línea gráfica de Klean N Green NYC</div>
+<div class="brandg" id="bsw"></div>
+<div class="grid g3">
+<div><b>Tipografías</b><p style="margin:4px 0 0;font-size:22px;font-family:var(--hf);font-weight:600;color:var(--navy)">Cormorant Garamond SemiBold</p><p style="margin:0;font-size:12.5px;color:var(--mute)">Titulares</p><p style="margin:8px 0 0;font-size:16px;font-weight:500">Jost Medium</p><p style="margin:0;font-size:12.5px;color:var(--mute)">Líneas secundarias y botones</p></div>
+<div><b>Estilo</b><ul class="dots"><li>Luminoso, aireado y natural, con luz de ventana.</li><li>Verde como acento: plantas, paños de microfibra verdes.</li><li>Sin neón ni filtros dramáticos.</li></ul></div>
+<div><b>Texto y botón</b><ul class="dots"><li>Panel blanco cálido con texto verde oscuro, o banda verde oscuro con texto blanco.</li><li>Botón "Get a quote": rectángulo verde #2E7D32, texto blanco, esquinas de 2 px.</li><li>El logo no lo genera la IA: lo coloco yo al editar, y por eso el prompt deja el espacio libre arriba a la izquierda.</li></ul></div>
+</div>
+<p style="font-size:12.5px;color:var(--mute);margin:10px 0 0">Fuente: kleannyc.com. El magenta de la web (#CC3366) se usa solo en enlaces, por lo que no entra en las piezas.</p></div>
+<div class="tools" id="ptools" style="margin-top:18px"></div><div class="prog"><span style="font-size:13px;color:var(--mute)">Generados</span><div class="bar"><i id="pbar" style="width:0"></i></div><b id="ptxt">0/0</b></div>
+<div id="plist"></div>
+<h3 style="margin:36px 0 6px;font-size:26px">Entrevistas y videos con personas reales</h3>
+<div class="card dark"><h3>Qué me parece</h3><p>Es la mejor idea para esta etapa. El mayor vacío del contenido actual es la prueba real, y una entrevista corta con una persona real del equipo o con un cliente la da mejor que cualquier pieza generada. Se graba con un celular, y yo me encargo del recorte, los subtítulos y la pantalla final.</p><p><b>Condición:</b> las personas entrevistadas deben ser reales. Un cliente o un testimonio inventado con IA sería un testimonio falso, va contra las normas de las plataformas y puede traer problemas de publicidad engañosa. Los presentadores con IA quedan para consejos, rotulados.</p><p><b>Dónde encajan:</b> sustituir los videos con presentador IA del 1, 10 y 17 de diciembre por entrevistas reales, y sumar una por semana desde la semana 2 del plan de clientes.</p></div>
+<div class="grid g3" id="pint" style="margin-top:14px"></div>
+<div class="card soft" style="margin-top:14px"><h3>Cómo grabar</h3><ul class="dots"><li>Celular en vertical, a la altura de los ojos, con luz natural de frente y en un lugar silencioso.</li><li>Micrófono de solapa o el celular cerca de quien habla; el audio importa más que la imagen.</li><li>Pregunta fuera de cámara; la persona responde con tono natural.</li><li>Tres segundos de silencio antes y después de cada respuesta; repetir si se corta.</li><li>Plano general y plano cercano del mismo lugar.</li><li>Cliente: consentimiento por escrito para su imagen, su voz y su reseña. Puedo redactar el texto.</li><li>Nada de direcciones, placas ni datos personales visibles.</li></ul></div>
+</div></section>
 <section id="pendientes"><div class="wrap"><div class="kick">Puesta en marcha</div><h2 id="chkt"></h2><p class="lead" id="chklead"></p>
 <div class="prog"><div class="bar"><i id="chkbar" style="width:0"></i></div><b id="chktxt">0 %</b></div>
 <div class="grid g2"><div class="card" id="chkredes"></div><div><div class="card soft"><div class="lab">Descripción sugerida para los perfiles</div><p style="font-family:var(--hf);font-style:italic;font-size:19px;color:var(--navy)" id="bio"></p></div><div class="card" style="margin-top:14px"><h3>Cómo se mide</h3><ul class="dots" id="measure"></ul></div></div></div></div></section>
@@ -157,6 +187,282 @@ $('#dclose').onclick=()=>dlg.close(); $('#dsave').onclick=()=>{save('nota-'+cur.
 function paint(){ document.querySelectorAll('input[data-k]').forEach(i=>i.checked=!!state[i.dataset.k]);
   let pub=0; document.querySelectorAll('.st').forEach(b=>{const v=state['st-'+b.dataset.st]||0; b.dataset.s=v; b.textContent=ST[v]+(state['nota-'+b.dataset.st]?' · con nota':''); if(v===3)pub++;});
   $('#pubbar').style.width=(pub/28*100)+'%'; $('#pubtxt').textContent=pub+'/28';
-  const done=D.chk.filter((_,i)=>state['red-'+i]).length; const pc=Math.round(done/D.chk.length*100); $('#chkbar').style.width=pc+'%'; $('#chktxt').textContent=pc+' %'; }
+  const done=D.chk.filter((_,i)=>state['red-'+i]).length; const pc=Math.round(done/D.chk.length*100); $('#chkbar').style.width=pc+'%'; $('#chktxt').textContent=pc+' %'; if(window.paintPrompts)window.paintPrompts(); }
+
+/* prompts */
+(function(){
+const DAYS = [
+{id:"d28",d:"28 nov",dow:"Sáb",title:"El fin de semana largo es para la gente",svc:"Residencial",type:"img",
+ prompts:[{l:"Imagen",t:`A bright living room in a New York apartment on a relaxed holiday weekend: a family with two children and a golden retriever play a board game on the sofa and the floor, laughing. The room is spotless and tidy, soft afternoon window light, wooden floor with a clean sheen, a green plant on a shelf. Warm, lived-in, authentic.`}],
+ overlay:`The long weekend is for people, not for scrubbing. · Non-toxic · Biodegradable · Safe for kids & pets`,
+ note:`Se añade la línea ecológica de la web.`},
+{id:"d29",d:"29 nov",dow:"Dom",title:"Checkout 11:00 AM. Check-in 3:00 PM.",svc:"Airbnb",type:"done",prompts:[],
+ overlay:`Ya está hecho: Reel 1, 19,7 s, sin música.`,
+ note:`En Metricool todavía está el borrador antiguo del carrusel; hay que reemplazarlo por este Reel.`},
+{id:"d30",d:"30 nov",dow:"Lun",title:"Tu equipo en el negocio, no en los basureros",svc:"Comercial",type:"img",
+ prompts:[{l:"Imagen",t:`An open-plan New York office in the early evening after hours: tidy desks with chairs pushed in, city lights through large windows, and in the background one cleaner in a neutral uniform wiping a meeting-room table with a green microfiber cloth, calm and unobtrusive. Realistic, clean, professional.`}],
+ overlay:`Your team on what moves the business. · Off-hours service available.`},
+{id:"d1",d:"1 dic",dow:"Mar",title:"Un calendario, menos llamadas",svc:"Administradores / vivienda corporativa",type:"vid",
+ prompts:[{l:"Video: presentadora",t:`A friendly property manager in her thirties sits at a bright desk with a laptop showing a plain colorful calendar grid with no readable text, apartment keys beside her. She speaks directly to camera with a warm, confident tone and natural hand gestures: counting on her fingers, pointing toward the calendar, nodding. She says: "Managing units through year-end? Build one cleaning calendar. List every turnover and vacancy date, book the cleans before the holidays, and send the access details once." Realistic office, natural light.`}],
+ overlay:`One calendar. Fewer calls. · Book the cleans before the holidays.`,
+ note:`Mejor si lo graba una persona real del equipo (ver Entrevistas). Con IA, rotular.`},
+{id:"d2",d:"2 dic",dow:"Mié",title:"Antes y después de un trabajo real",svc:"Residencial",type:"real",prompts:[],
+ shots:[`Mismo ángulo y luz antes y después, en cocina, baño y sala.`,`Tres planos por espacio: general, detalle y cercano.`,`Un clip corto de manos limpiando.`,`Permiso del cliente; sin direcciones ni rostros.`],
+ overlay:`Before and after of a real job. · That's the time they got back.`,
+ note:`Debe ser material real. Si no hay, se cambia la pieza.`},
+{id:"d3",d:"3 dic",dow:"Jue",title:"Lo que una limpieza comercial te quita de encima",svc:"Comercial",type:"vid",
+ prompts:[
+ {l:"Clip A: oficina",t:`Early morning in a New York office: a cleaner in a neutral uniform wipes desks and the area around computer monitors with a green microfiber cloth, tidy desks, soft light through tall windows, smooth slow camera movement.`},
+ {l:"Clip B: sala de reuniones",t:`A glass-walled meeting room with a long table and chairs: the cleaner arranges the chairs, wipes the table and empties a small bin, calm and efficient, city view behind.`},
+ {l:"Clip C: baño y cocina",t:`An office restroom and kitchenette: the cleaner polishes a mirror and sanitizes a counter, shiny surfaces and clean reflections, bright and fresh.`}],
+ overlay:`What a commercial clean takes off your plate. · Desks · Meeting rooms · Kitchens · Restrooms · Lobbies · Floors · Daily, weekly or custom.`},
+{id:"d4",d:"4 dic",dow:"Vie",title:"Visitas este fin de semana: limpia estos 5 puntos",svc:"Residencial (consejo)",type:"vid",
+ prompts:[
+ {l:"Clip A: manija e interruptor",t:`Close-up of a hand wiping a brass door handle and then a light switch with a green microfiber cloth, bright hallway, shallow depth of field.`},
+ {l:"Clip B: llave y control",t:`Close-up of a hand wiping a kitchen faucet and then a generic TV remote control without any brand, clean kitchen counter, soft natural light.`},
+ {l:"Clip C: refrigerador",t:`Close-up of a hand wiping a stainless steel fridge handle, then a satisfied person closes the fridge and smiles toward guests chatting out of focus in the background.`}],
+ overlay:`Guests this weekend? Wipe these 5. · 1 Door handles · 2 Light switches · 3 Faucets · 4 Remotes · 5 Fridge handle · Five minutes, big difference.`},
+{id:"d5",d:"5 dic",dow:"Sáb",title:"Tu sábado, de vuelta",svc:"Residencial recurrente",type:"img",
+ prompts:[{l:"Imagen",t:`A calm Saturday morning in a tidy New York apartment: a woman in her thirties with a mug of coffee sits by a large window with a book, a small dog curled up beside her, spotless wooden floor and a clean kitchen behind her, soft golden light.`}],
+ overlay:`Saturday is yours again. · Weekly · Biweekly · Monthly`},
+{id:"d6",d:"6 dic",dow:"Dom",title:"Sal, humedad y barro en la entrada",svc:"Residencial",type:"img",
+ prompts:[
+ {l:"Diapositiva 1",t:`A New York apartment entryway in winter: snow-wet boots on a plain mat, grey salt marks and muddy footprints on the tiled floor, a coat rack, warm hallway light, realistic.`},
+ {l:"Diapositiva 2",t:`A cleaner in a neutral uniform mops the same entryway floor with a microfiber mop, a clear shiny wet streak showing clean tile beside the dirty area.`},
+ {l:"Diapositiva 3",t:`The same entryway completely clean and tidy, boots lined up neatly, floor gleaming, warm welcoming light.`}],
+ overlay:`1: Winter brings salt, damp and mud. · 2: We take care of floors and entryways. · 3: Ready for your guests.`,
+ note:`Cambio: antes decía "floors, mats and rugs"; la web no ofrece tapetes ni alfombras en el servicio residencial.`},
+{id:"d7",d:"7 dic",dow:"Lun",title:"Tus próximos huéspedes ya vienen en camino",svc:"Airbnb",type:"img",
+ prompts:[{l:"Imagen",t:`A bright, hotel-style studio rental in New York: a perfectly made white bed with fluffed pillows and a folded throw, a small welcome basket and a set of keys on the bedside table, a tidy kitchenette behind, soft morning light.`}],
+ overlay:`Your next guests are already on their way. We'll have it ready.`},
+{id:"d8",d:"8 dic",dow:"Mar",title:"Empieza el día listo",svc:"Oficinas",type:"vid",
+ prompts:[
+ {l:"Clip A: noche",t:`A New York office at night, empty and quiet: a cleaner wipes desks and empties bins under soft overhead lights, city lights outside, smooth slow movement.`},
+ {l:"Clip B: mañana",t:`The same office the next morning: sunlight, tidy desks, employees arrive with coffee and sit down relaxed and ready to work, natural conversation and gestures.`}],
+ overlay:`Start the day ready. · Desks · Meeting rooms · Restrooms · Off-hours if you prefer.`,
+ note:`Cambio: el 8 de dic es martes; antes decía "Monday starts ready".`},
+{id:"d9",d:"9 dic",dow:"Mié",title:"Después de huéspedes o fiesta, reseteamos",svc:"Airbnb / residencial",type:"img",
+ prompts:[
+ {l:"Diapositiva 1: cocina",t:`A kitchen after a party in a New York apartment: glasses and plates on the counters, confetti on the floor, soft evening light, realistic and a bit messy.`},
+ {l:"Diapositiva 2: sala",t:`A living room after guests have left: cushions scattered, a throw on the floor, empty cups on the coffee table, soft light, realistic.`},
+ {l:"Diapositiva 3: baño",t:`A small apartment bathroom after a busy weekend: towels on the floor, toiletries on the sink, realistic and a bit messy.`},
+ {l:"Diapositiva 4: todo listo",t:`A bright New York apartment completely reset and ready for the next check-in: bed made, kitchen counters clear, living room tidy, spotless bathroom visible through the door, warm morning light.`}],
+ overlay:`After guests or a party, you rest and we reset. · Kitchen · Living areas · Bathrooms · Beds.`},
+{id:"d10",d:"10 dic",dow:"Jue",title:"Tú respondes a los huéspedes, nosotros dejamos todo listo",svc:"Airbnb",type:"vid",
+ prompts:[
+ {l:"Clip A: anfitrión",t:`A host in his thirties sits on a sunny New York apartment balcony typing a reply on his phone with a relaxed smile, a coffee beside him, natural movement and glances.`},
+ {l:"Clip B: la cama",t:`Inside the rental, a cleaner makes the bed with crisp white sheets and fluffs the pillows, glancing at a printed checklist on the nightstand.`},
+ {l:"Clip C: llegada",t:`A couple with suitcases enters the ready apartment, smiling and looking around impressed, natural gestures.`}],
+ overlay:`Reply to guests. We'll keep it ready. · Same checklist every time.`},
+{id:"d11",d:"11 dic",dow:"Vie",title:"El punto que nadie limpia: los rieles de las ventanas",svc:"Residencial (consejo)",type:"vid",
+ prompts:[
+ {l:"Clip A: aspirar",t:`Close-up of a handheld vacuum removing dust and grit from a window track on a New York apartment window, bright daylight, satisfying detail.`},
+ {l:"Clip B: limpiar",t:`A hand wipes the same window track and frame with a damp green microfiber cloth, the track becoming visibly clean, shallow depth of field.`}],
+ overlay:`The spot nobody cleans: window tracks. · 1 Vacuum · 2 Wipe with a damp cloth · Let us handle the rest.`,
+ note:`Cambio: el cierre ya no promete los rieles como servicio; dice "handle the rest".`},
+{id:"d12",d:"12 dic",dow:"Sáb",title:"¿Cuál es el tuyo?",svc:"Marca",type:"img",
+ prompts:[
+ {l:"Imagen 1: residencial",t:`A tidy, cozy New York apartment living room with a sofa, plants and a clean wooden floor, soft daylight, nobody in the frame.`},
+ {l:"Imagen 2: comercial",t:`A bright, modern New York office with tidy desks, glass meeting room and city view, nobody in the frame.`},
+ {l:"Imagen 3: post-construcción",t:`A freshly renovated empty New York room with new walls, clean floor and large windows, ready for occupancy, no dust, nobody in the frame.`},
+ {l:"Imagen 4: Airbnb y vivienda corporativa",t:`A stylish furnished studio rental in New York with a made bed, small sofa and kitchenette, soft light, nobody in the frame.`}],
+ overlay:`Which one is yours? · Residential · Commercial · Post-construction · Airbnb & corporate housing`,
+ note:`Cambio: se usan los nombres de servicio de la web, no "Home · Office · Vacation rental · Post-renovation".`},
+{id:"d13",d:"13 dic",dow:"Dom",title:"Cierra el año con una oficina limpia",svc:"Comercial",type:"img",
+ prompts:[
+ {l:"Diapositiva 1",t:`A New York office in the evening at the end of the year: desks with tidy paperwork, a few team members packing up for the day, city lights through large windows.`},
+ {l:"Diapositiva 2",t:`The same office after hours: a cleaner in a neutral uniform wipes the desks and empties bins, quiet and efficient, soft overhead lights.`},
+ {l:"Diapositiva 3",t:`The same office the next morning, bright and spotless, employees arriving with coffee, relaxed and ready.`}],
+ overlay:`Close the year with a clean office, and without your team staying late. · We work around your hours.`},
+{id:"d14",d:"14 dic",dow:"Lun",title:"Terminó la obra, el polvo es nuestro",svc:"Post-renovación",type:"img",
+ prompts:[{l:"Imagen",t:`A newly renovated New York kitchen with fine white construction dust on the counters and floor and small marks of painter's tape, a cleaner in a mask and neutral uniform wipes a countertop with a green microfiber cloth, half of the counter already spotless.`}],
+ overlay:`The work is done. The dust is ours. · Post-renovation cleaning for owners, remodeling companies and property managers.`,
+ note:`Cambio: la web habla de empresas de remodelación y contratistas; ya no se menciona "designers".`},
+{id:"d15",d:"15 dic",dow:"Mar",title:"Entrega de unidad: 3 controles",svc:"Administradores",type:"vid",
+ prompts:[
+ {l:"Clip A: recorrido",t:`A property manager walks through an empty clean apartment with a tablet showing a generic checklist with no readable text, checking each room, bright and tidy.`},
+ {l:"Clip B: fotos",t:`The property manager photographs a clean kitchen and bathroom with her phone, close-up of hands and phone, natural movement.`},
+ {l:"Clip C: entrega",t:`She makes a note on the tablet, smiles, closes the door of the ready unit and hands the keys to a new tenant, natural gestures.`}],
+ overlay:`Handing over a unit? 3 checks. · 1 Walk every room with a checklist · 2 Photograph the condition · 3 Note what needs follow-up`},
+{id:"d16",d:"16 dic",dow:"Mié",title:"El contratista se fue, el polvo no",svc:"Post-construcción",type:"img",
+ prompts:[
+ {l:"Diapositiva 1",t:`A newly built New York living room right after contractors leave: drop cloths, a ladder, fine dust on the windows and floor, daylight, realistic.`},
+ {l:"Diapositiva 2",t:`A cleaner in a neutral uniform wipes a large window and its frame, half clean and half dusty, bright daylight.`},
+ {l:"Diapositiva 3",t:`The same room completely clean and ready to use: spotless windows, shiny floor, a bathroom and kitchen visible, warm light.`}],
+ overlay:`The contractor is gone. The dust isn't. · Surfaces · Windows · Kitchens · Bathrooms · Floors`},
+{id:"d17",d:"17 dic",dow:"Jue",title:"3 cosas que los anfitriones dejan de hacer",svc:"Airbnb",type:"vid",
+ prompts:[
+ {l:"Clip A: anfitrión hablando",t:`A relaxed host in his thirties sits in a café with a laptop and phone and speaks directly to camera with natural hand gestures: counting three on his fingers, shaking his head, shrugging, smiling. He says: "Three things hosts stop doing when we take over. Chasing someone to clean before check-in. Rushing between check-out and check-in. Wondering whether every room was checked." Natural window light.`},
+ {l:"Clip B: de apoyo",t:`A cleaner in a neutral uniform walks through a rental apartment ticking items on a printed checklist, checking the bedroom, bathroom and kitchen, calm and professional.`}],
+ overlay:`3 things hosts stop doing. · 1 Chasing someone to clean · 2 Rushing between check-out and check-in · 3 Wondering if every room was checked`,
+ note:`Mejor con un anfitrión real (ver Entrevistas). Con IA, rotular.`},
+{id:"d18",d:"18 dic",dow:"Vie",title:"¿Visitas en una hora? Tú cocinas, nosotros limpiamos",svc:"Residencial (consejo)",type:"vid",
+ prompts:[
+ {l:"Clip A: cocina",t:`A woman in a bright New York kitchen chops vegetables and stirs a pot, relaxed and happy, natural hand movement and glances toward the clock, tidy counters, warm evening light.`},
+ {l:"Clip B: la entrada",t:`A cleaner in a neutral uniform vacuums a hallway entry and wipes the bathroom mirror quickly and efficiently while the host cooks in the background; at the end the front door opens and guests walk in smiling.`}],
+ overlay:`Guests in an hour? You cook. We clean. · Clear surfaces · Kitchen counter · Quick bathroom wipe · Vacuum the entry`},
+{id:"d19",d:"19 dic",dow:"Sáb",title:"Gracias por 2026",svc:"Reseñas",type:"real",prompts:[],
+ shots:[`Foto del equipo completo, de frente, con luz natural, sonriendo.`,`Sin logos de terceros ni datos personales visibles.`],
+ overlay:`Thank you for 2026. · 53 Google reviews, thanks to clients who trusted us with their time.`,
+ note:`Cambio: se usa "53 Google reviews" en lugar de "5.0" hasta confirmar el promedio en el perfil de Google.`},
+{id:"d20",d:"20 dic",dow:"Dom",title:"Cuatro servicios, una promesa",svc:"Marca y zonas",type:"img",
+ prompts:[
+ {l:"Diapositiva 1: Manhattan",t:`A Manhattan street in morning light with brownstones, trees and a few pedestrians, realistic, no readable signs.`},
+ {l:"Diapositiva 2: Brooklyn",t:`A tree-lined Brooklyn brownstone street in soft morning light, realistic, no readable signs.`},
+ {l:"Diapositiva 3: Queens",t:`A residential Queens street with small shops and apartment buildings, daylight, realistic, no readable signs.`},
+ {l:"Diapositiva 4: Jersey City",t:`The Jersey City waterfront with the Manhattan skyline across the river in clear daylight, realistic.`},
+ {l:"Diapositiva 5: Hoboken",t:`A Hoboken waterfront promenade at golden hour with the skyline across the river, a few people walking, realistic.`}],
+ overlay:`Four services, one promise: your time back. · Manhattan · Brooklyn · Queens · Jersey City · Hoboken`,
+ note:`Cambio: nombres de servicio como en la web (residencial, comercial, post-construcción, Airbnb y vivienda corporativa).`},
+
+{id:"r2",d:"Reel 2",dow:"Viral",title:"Lo que dejan los huéspedes",svc:"Airbnb · humor",type:"reel",
+ prompts:[
+ {l:"Clip A: el anfitrión",t:`A host in his thirties opens the door of a rental and freezes with wide eyes and a comically shocked expression, hands going to his head, looking at a living room with pizza boxes, a single sock on the floor and leftover balloons. Natural exaggerated reaction, realistic.`},
+ {l:"Clip B: lo que aparece",t:`A cleaner calmly finds forgotten items under a bed: one slipper, a phone charger, a stuffed toy, holding each up with a small amused smile.`},
+ {l:"Clip C: todo listo",t:`The same room completely reset and spotless; the host exhales with relief and gives a thumbs up toward the camera, natural smile.`}],
+ overlay:`Things guests leave behind. · Not your problem. · Check-in at 3:00 PM.`},
+{id:"r3",d:"Reel 3",dow:"Viral",title:"Antes y después: cocina y baño",svc:"Residencial / Airbnb",type:"reel",
+ prompts:[
+ {l:"Clip A: el antes",t:`A messy New York kitchen and bathroom: dishes in the sink, stained counters, soap scum on the shower glass, realistic and dim light, slow camera pan.`},
+ {l:"Clip B: la acción",t:`A cleaner scrubs a kitchen counter and sprays and wipes a shower glass with green microfiber cloths, quick efficient movements, close-ups of hands.`},
+ {l:"Clip C: el después",t:`The same kitchen and bathroom now spotless and shining, bright light, slow camera pan matching the first clip.`}],
+ overlay:`Same kitchen. Same bathroom. · Before. · After. · Non-toxic, biodegradable products.`},
+{id:"r4",d:"Reel 4",dow:"Viral",title:"Anfitrión a las 2:59 pm",svc:"Airbnb · humor",type:"reel",
+ prompts:[
+ {l:"Clip A: el reloj",t:`A host paces in a hallway of a rental apartment, nervously checking his wristwatch and phone, comic tension, natural exaggerated gestures.`},
+ {l:"Clip B: último detalle",t:`A cleaner in a neutral uniform places the last pillow on a made bed and straightens the curtains, calm and unhurried.`},
+ {l:"Clip C: llegada",t:`The apartment door opens and a couple with suitcases enters, the host greets them with a relaxed smile, the room perfect behind them.`}],
+ overlay:`2:59 PM. · Check-in at 3:00 PM. · We had it ready.`},
+{id:"r5",d:"Reel 5",dow:"Viral",title:"Las reseñas de 5 estrellas se limpian solas",svc:"Airbnb",type:"reel",
+ prompts:[
+ {l:"Clip A: el espacio",t:`A slow reveal of a spotless, bright New York rental apartment: bed, kitchen, bathroom, soft morning light, smooth camera movement.`},
+ {l:"Clip B: las estrellas",t:`A hand holds a phone showing a generic five-star rating card with large yellow stars and no logos or app interface, inside the bright clean living room.`},
+ {l:"Clip C: la sonrisa",t:`The host smiles at the phone and looks up proud and relieved, natural expression.`}],
+ overlay:`5-star reviews start here. · A checklist built for your property.`},
+{id:"r6",d:"Reel 6",dow:"Viral",title:"La oficina: lunes vs viernes",svc:"Comercial · humor",type:"reel",
+ prompts:[
+ {l:"Clip A: lunes",t:`A New York office on a Monday morning, spotless and bright, tidy desks and a fresh plant, employees arriving with coffee.`},
+ {l:"Clip B: viernes",t:`The same office on a Friday evening: coffee cups, papers and sticky notes on the desks, chairs askew, a tired employee waving goodbye, comedic.`},
+ {l:"Clip C: lunes otra vez",t:`The same office on Monday morning again, spotless as if nothing had happened, employees entering relaxed, soft light.`}],
+ overlay:`Monday. · Friday. · Monday again. · Off-hours cleaning.`},
+{id:"r7",d:"Reel 7",dow:"Viral",title:"POV: eres la cama recién hecha",svc:"Airbnb · humor",type:"reel",
+ prompts:[
+ {l:"Clip A: sin hacer",t:`Point-of-view from a mattress: the camera lies on an unmade bed looking up at a bright ceiling while a cleaner's face leans into the frame with a friendly smile.`},
+ {l:"Clip B: la cama",t:`Close-up of cleaner's hands pulling crisp white sheets tight and fluffing pillows, soft light, satisfying movement.`},
+ {l:"Clip C: el huésped",t:`A guest in casual clothes drops onto the perfect bed with a happy sigh, comfortable and relaxed.`}],
+ overlay:`POV: you're the freshly made bed. · Hotel-style beds.`},
+{id:"r8",d:"Reel 8",dow:"Viral",title:"Mitos de limpieza para Airbnb",svc:"Airbnb · consejo",type:"reel",
+ prompts:[
+ {l:"Clip A: presentadora",t:`A cheerful woman in her thirties in a bright New York apartment speaks directly to camera with natural expressive hand gestures: shaking a finger for "myth", an open palm for "fact", counting on her fingers. She says: "Myth: if it looks clean, it's guest-ready. Fact: guests notice the high-touch spots first. Handles, switches and remotes." Natural window light, relaxed and confident.`},
+ {l:"Clip B: de apoyo",t:`Close-up cutaways of a hand wiping a door handle, a light switch and a TV remote with a green microfiber cloth, bright and clean.`}],
+ overlay:`Myth: if it looks clean, it's guest-ready. · Fact: guests notice the high-touch spots first.`}
+];
+
+
+const TEXT = {
+ d28_0:`"The long weekend is for people, not for scrubbing." Smaller line below: "Non-toxic · Biodegradable · Safe for kids & pets"`,
+ d30_0:`"Your team on what moves the business." Smaller line: "Off-hours service available."`,
+ d1_0:`"One calendar. Fewer calls."`,
+ d3_0:`"What a commercial clean takes off your plate."`,
+ d3_1:`"Desks · Meeting rooms · Kitchens"`,
+ d3_2:`"Restrooms · Lobbies · Floors" and below it "Daily, weekly or custom."`,
+ d4_0:`"Guests this weekend? Wipe these 5." then "1 Door handles" and "2 Light switches" as the actions happen.`,
+ d4_1:`"3 Faucets" and "4 Remotes" as the actions happen.`,
+ d4_2:`"5 Fridge handle" then "Five minutes, big difference."`,
+ d5_0:`"Saturday is yours again." Smaller line: "Weekly · Biweekly · Monthly"`,
+ d6_0:`"Winter brings salt, damp and mud."`,
+ d6_1:`"We take care of floors and entryways."`,
+ d6_2:`"Ready for your guests."`,
+ d7_0:`"Your next guests are already on their way. We'll have it ready."`,
+ d8_0:`"Start the day ready."`,
+ d8_1:`"Desks · Meeting rooms · Restrooms" and below it "Off-hours if you prefer."`,
+ d9_0:`"Kitchen"`, d9_1:`"Living areas"`, d9_2:`"Bathrooms"`,
+ d9_3:`"After guests or a party, you rest and we reset." Smaller line: "Ready for the next check-in."`,
+ d10_0:`"Reply to guests."`, d10_1:`"We'll keep it ready."`, d10_2:`"Same checklist every time."`,
+ d11_0:`"The spot nobody cleans: window tracks." then "1 Vacuum"`,
+ d11_1:`"2 Wipe with a damp cloth" then "Let us handle the rest."`,
+ d12_0:`"Which one is yours?" with the label "Residential"`,
+ d12_1:`The label "Commercial"`, d12_2:`The label "Post-construction"`, d12_3:`The label "Airbnb & corporate housing"`,
+ d13_0:`"Close the year with a clean office."`,
+ d13_1:`"Without your team staying late."`,
+ d13_2:`"We work around your hours."`,
+ d14_0:`"The work is done. The dust is ours."`,
+ d15_0:`"Handing over a unit? 3 checks." then "1 Walk every room with a checklist"`,
+ d15_1:`"2 Photograph the condition"`,
+ d15_2:`"3 Note what needs follow-up"`,
+ d16_0:`"The contractor is gone. The dust isn't."`,
+ d16_1:`"Surfaces · Windows"`,
+ d16_2:`"Kitchens · Bathrooms · Floors" and below it "Ready to use."`,
+ d17_0:`"3 things hosts stop doing."`,
+ d17_1:`"1 Chasing someone to clean" "2 Rushing between check-out and check-in" "3 Wondering if every room was checked", one after another.`,
+ d18_0:`"Guests in an hour? You cook."`,
+ d18_1:`"We clean."`,
+ d20_0:`"Four services, one promise: your time back." with the label "Manhattan"`,
+ d20_1:`The label "Brooklyn"`, d20_2:`The label "Queens"`, d20_3:`The label "Jersey City"`, d20_4:`The label "Hoboken"`,
+ r2_0:`"Things guests leave behind."`, r2_1:`"Not your problem."`, r2_2:`"Check-in at 3:00 PM."`,
+ r3_0:`"Same kitchen. Same bathroom." then "Before."`,
+ r3_1:`No text.`,
+ r3_2:`"After." then "Non-toxic, biodegradable products."`,
+ r4_0:`"2:59 PM."`, r4_1:`"Check-in at 3:00 PM."`, r4_2:`"We had it ready."`,
+ r5_0:`"5-star reviews start here."`, r5_2:`"A checklist built for your property."`,
+ r6_0:`"Monday."`, r6_1:`"Friday."`, r6_2:`"Monday again." then "Off-hours cleaning."`,
+ r7_0:`"POV: you're the freshly made bed."`, r7_1:`"Hotel-style beds."`,
+ r8_0:`"Myth: if it looks clean, it's guest-ready."`,
+ r8_1:`"Fact: guests notice the high-touch spots first."`
+};
+
+const INTERVIEWS = [
+ {t:"Pregúntale al equipo",who:"Una persona del equipo de limpieza",q:[`What's the first thing you check in a turnover?`,`What do guests notice first?`,`What do hosts usually forget?`,`How do you keep every turnover the same?`,`What products do you use, and why?`]},
+ {t:"Recorrido del checklist",who:"La persona encargada del equipo, caminando por una propiedad",q:[`Walk us through your checklist, room by room.`,`What changes from one property to another?`,`How do you handle a tight check-out and check-in window?`,`What do you do between busy stretches?`]},
+ {t:"Por qué se cambió",who:"Un cliente anfitrión real, con consentimiento por escrito",q:[`What was the hardest part of turnovers before?`,`What changed when you started working with us?`,`How have your reviews or your calendar changed?`,`What would you tell another host?`]},
+ {t:"Oficina fuera de horario",who:"Una persona de una oficina cliente, con consentimiento",q:[`What did the office look like before?`,`What changed with off-hours cleaning?`,`What do your clients and your team notice?`,`Would you recommend it?`]},
+ {t:"Eco y seguridad",who:"Quien prepara el carrito de limpieza",q:[`What's in your cleaning kit?`,`Why non-toxic and biodegradable products?`,`What does that mean for kids and pets at home?`,`Is there a difference you can see or smell?`]}
+];
+
+
+const BRAND_SW=[["#173F24","Verde oscuro","Titulares y fondos oscuros"],["#2E7D32","Verde marca","Principal y botones"],["#4CB748","Verde fresco","Acentos"],["#DCEBD5","Verde salvia","Fondos suaves"],["#FAF9F6","Blanco cálido","Fondo base"],["#333333","Gris texto","Texto del cuerpo"]];
+document.getElementById('bsw').innerHTML=BRAND_SW.map(c=>`<div class="bsw"><i style="background:${c[0]}"></i><div><b>${c[1]}</b>${c[0]}<br><span style="color:var(--mute)">${c[2]}</span></div></div>`).join('');
+const BRAND=`Brand look and feel: Klean-N-Green NYC, eco-friendly cleaning, calm, fresh, professional and premium. Palette: deep green #173F24, brand green #2E7D32, fresh green #4CB748, sage #DCEBD5, warm white #FAF9F6, text grey #333333. Bright, airy scenes with soft natural window light, warm white walls, natural wood and plants, and subtle green accents such as green microfiber cloths and houseplants. Clean, slightly warm color grade, gentle contrast, no neon, no dramatic filters. Leave clear empty space in the top-left corner for the logo; do not draw any logo.`;
+const TXT_IMG=`Text style: headline in Cormorant Garamond SemiBold, deep green #173F24 on a warm white #FAF9F6 panel (or warm white on a deep green #173F24 band); secondary lines in Jost Medium; a thin fresh green #4CB748 accent line above the headline; left aligned in the lower third with generous margins; correctly spelled, high contrast, no other text anywhere.`;
+const TXT_VID=`Text style: titles appear as clean animated captions that fade in with a gentle upward slide and fade out; headline in Cormorant Garamond SemiBold, deep green #173F24 on a warm white #FAF9F6 panel (or warm white on a deep green #173F24 band); secondary lines in Jost Medium; thin fresh green #4CB748 accent line; lower third, generous margins; correctly spelled, high contrast, no other text anywhere. Do not add an end screen or a logo.`;
+const TECH_IMG=`Technical style: photorealistic documentary photograph, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos. Cleaning products are plain spray bottles without labels and green microfiber cloths. No logos, no brand names, no watermarks.`;
+const TECH_VID=`Technical style: photorealistic, shot like a modern smartphone video with subtle handheld movement, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos; plain unlabeled spray bottles and green microfiber cloths. People move naturally, blink and use their hands; nothing looks frozen. When a person speaks to camera, they use natural gestures and hand movement and an expressive face. No logos, no brand names, no watermarks.`;
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+function compose(k,day,p){
+  const img=day.type==='img', tx=TEXT[k];
+  let out='Scene: '+p.t;
+  if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+(img?TXT_IMG:TXT_VID);
+  else out+='\n\nText on screen: none.';
+  return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG:TECH_VID);
+}
+const LAB={img:'Imagen',vid:'Video',reel:'Reel viral',real:'Material real',done:'Hecho'};
+const PF=[['all','Todo'],['img','Imágenes'],['vid','Videos'],['reel','Reels virales'],['real','Material real']];
+let pf='all'; const tl=document.getElementById('ptools');
+function tools(){ tl.innerHTML=PF.map(f=>`<button data-pf="${f[0]}" class="${pf===f[0]?'on':''}">${f[1]}</button>`).join(''); }
+function render(){
+  const L=document.getElementById('plist'); L.innerHTML='';
+  DAYS.forEach(x=>{ if(pf!=='all'&&x.type!==pf) return;
+    let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
+    x.prompts.forEach((p,i)=>{ const k=x.id+'_'+i; const on=!!state['gen-'+k];
+      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(k,x,p))}</pre></div>`; });
+    if(x.shots) h+=`<ul class="dots">${x.shots.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
+    if(x.type==='real'||x.type==='done') h+=`<p style="font-size:13.5px;margin:8px 0 0"><b>Texto de la pieza:</b> ${esc(x.overlay)}</p>`;
+    if(x.note) h+=`<div class="pnote">${esc(x.note)}</div>`;
+    const c=document.createElement('article'); c.className='pcard'; c.innerHTML=h; L.appendChild(c); });
+  count();
+}
+function count(){ let t=0,d=0; DAYS.forEach(x=>x.prompts.forEach((p,i)=>{t++; if(state['gen-'+x.id+'_'+i])d++;}));
+  document.getElementById('ptxt').textContent=d+'/'+t; document.getElementById('pbar').style.width=(t?d/t*100:0)+'%'; }
+window.paintPrompts=count;
+document.getElementById('pint').innerHTML=INTERVIEWS.map(i=>`<div class="card"><h3>${esc(i.t)}</h3><p style="color:var(--mute)">${esc(i.who)}</p><ul class="dots">${i.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('prompts').addEventListener('click',e=>{
+  const f=e.target.closest('[data-pf]'); if(f){ pf=f.dataset.pf; tools(); render(); return; }
+  const b=e.target.closest('[data-cp]'); if(!b) return; const el=document.getElementById('pp_'+b.dataset.cp), txt=el.textContent;
+  const fb=()=>{ const r=document.createRange(); r.selectNodeContents(el); const s=getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent='Seleccionado: Ctrl+C'; setTimeout(()=>b.textContent='Copiar prompt',2500); };
+  try{ navigator.clipboard.writeText(txt).then(()=>{b.textContent='Copiado';setTimeout(()=>b.textContent='Copiar prompt',1500)},fb); }catch(err){ fb(); }
+});
+tools(); render();
+})();
+
 paint(); initFirebase();
 </script></body></html>
