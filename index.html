@@ -51,6 +51,7 @@ blockquote{margin:0;font-family:var(--hf);font-style:italic;font-size:24px;color
 .tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px;align-items:center}
 .tools button{font:inherit;font-size:13px;font-weight:600;padding:7px 13px;border-radius:99px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
 .tools button.on{background:var(--navy);color:#fff;border-color:var(--navy)}.tools .sep{width:1px;height:22px;background:var(--line);margin:0 4px}
+.post .top.Multi small{color:var(--gold2);opacity:1}.post .top.Multi,dialog .top.Multi{background:linear-gradient(135deg,#173F24,#2E7D32)}.mini{display:inline-block;font-size:9.5px;font-weight:700;color:#fff;border-radius:99px;padding:2px 7px;margin:3px 3px 0 0}.mini.IG{background:var(--ig)}.mini.FB{background:var(--fb)}.mini.LI{background:var(--li)}.mini.GB{background:#4285F4}.mini.TT{background:var(--tt)}.sh{font-family:var(--bf);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);margin:18px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}.pubs{display:grid;gap:5px}.pb{display:grid;grid-template-columns:110px 1fr;gap:2px 10px;font-size:13px}.pb i{grid-column:2;font-size:11.5px;color:var(--mute);font-style:normal}
 .week{margin-bottom:26px}.week h3{font-size:21px}.week small{color:var(--mute)}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:9px;margin-top:10px}@media(max-width:1000px){.days{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.days{grid-template-columns:1fr}}
 .post{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;cursor:pointer;transition:transform .12s,box-shadow .12s}
@@ -133,7 +134,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px}
 <div class="prog"><div class="bar"><i id="chkbar" style="width:0"></i></div><b id="chktxt">0 %</b></div>
 <div class="grid g2"><div class="card" id="chkredes"></div><div><div class="card soft"><div class="lab">Descripción sugerida para los perfiles</div><p style="font-family:var(--hf);font-style:italic;font-size:19px;color:var(--navy)" id="bio"></p></div><div class="card" style="margin-top:14px"><h3>Cómo se mide</h3><ul class="dots" id="measure"></ul></div></div></div></div></section>
 <footer><div class="wrap" id="foot"></div></footer>
-<dialog id="dlg"><div class="top" id="dtop"></div><div class="in"><dl id="ddl"></dl><label class="lab" for="dnote">Notas</label><textarea id="dnote" placeholder="Texto final, enlace al diseño, comentarios…"></textarea><div class="act"><button id="dclose">Cerrar</button><button class="pri" id="dsave">Guardar nota</button></div></div></dialog>
+<dialog id="dlg"><div class="top" id="dtop"></div><div class="in"><dl id="ddl"></dl><div id="dpubs"></div><label class="lab" for="dnote">Notas</label><textarea id="dnote" placeholder="Texto final, enlace al diseño, comentarios…"></textarea><div class="act"><button id="dclose">Cerrar</button><button class="pri" id="dsave">Guardar nota</button></div></div></dialog>
 <script type="module">
 /* Datos públicos del proyecto de Firebase (no son una contraseña). Si apiKey queda vacío, todo se guarda solo en el navegador. */
 const firebaseConfig = {"apiKey": "AIzaSyCddPYrWBCe0ObO3BLl1EvYCcXMPfyMQBQ", "authDomain": "kleannyc-redes.firebaseapp.com", "projectId": "kleannyc-redes", "storageBucket": "kleannyc-redes.firebasestorage.app", "messagingSenderId": "489454003848", "appId": "1:489454003848:web:3e179655d5792421a9e13d"};
@@ -182,20 +183,26 @@ async function initFirebase(){ if(!firebaseConfig.apiKey) return;
   }catch(e){ sync.textContent='Error al cargar Firebase'; sync.className='err'; console.error(e); } }
 document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.dataset.k; if(k)save(k,e.target.checked)});
 /* calendario */
+const NETI={'Instagram':['IG','IG'],'Facebook':['FB','FB'],'LinkedIn':['LI','LI'],'Google Business':['GB','GB'],'TikTok':['TT','TT']};
+const PUBS=p=>{const v=p.formato==='Video',c=p.formato==='Carrusel';return [
+ ['GB','GB','Google Business','09:30',v?'Publicación con video o foto':(c?'Publicación con la portada':'Publicación con imagen 4:3')],
+ ['LI','LI','LinkedIn','12:00',v?'Video 9:16':(c?'Carrusel en PDF 4:5':'Imagen 4:5')],
+ ['FB','FB','Facebook','12:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')],
+ ['IG','IG','Instagram','13:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')]].concat(v?[['TT','TT','TikTok','18:00','Video 9:16']]:[]);};
 const DIA={Lun:'LUNES',Mar:'MARTES','Mié':'MIÉRCOLES',Jue:'JUEVES',Vie:'VIERNES','Sáb':'SÁBADO',Dom:'DOMINGO'};
 for(let w=1;w<=13;w++){const d=el(`<div class="week"><h3>Semana ${w} <small>· ${D.themes[w-1]}</small></h3><div class="days"></div></div>`);
-  POSTS.filter(p=>p.semana===w).sort((a,b)=>dv(a.fecha)-dv(b.fecha)).forEach(p=>d.querySelector('.days').append(el(`<article class="post" data-id="${p.id}" data-red="${p.red}" data-fmt="${p.formato}"><div class="top ${p.red}"><small>${DIA[p.dia]}</small><b>${p.fecha}</b><span>${p.red}</span></div><div class="body"><div class="fmt">${p.formato}${p.idioma!==mainLang?' · '+p.idioma:''}</div><div class="pil">${p.pilar}</div><h4>${p.tema}</h4><div class="pil" style="text-transform:none;letter-spacing:0;font-size:11px;opacity:.85">Sale en: ${OUT(p.formato).map(n=>n.replace(' (Reel)',' Reel')).join(' · ')}</div></div><button class="st" data-st="${p.id}">Pendiente</button></article>`)));
+  POSTS.filter(p=>p.semana===w).sort((a,b)=>dv(a.fecha)-dv(b.fecha)).forEach(p=>d.querySelector('.days').append(el(`<article class="post" data-id="${p.id}" data-reds="${PUBS(p).map(b=>b[2]).join('|')}" data-fmt="${p.formato}"><div class="top Multi"><small>${DIA[p.dia]}</small><b>${p.fecha}</b></div><div class="body"><div class="fmt">${p.formato}${p.idioma!==mainLang?' · '+p.idioma:''}</div><div class="pil">${p.pilar}</div><h4>${p.tema}</h4><div>${PUBS(p).map(b=>`<span class="mini ${b[0]}">${b[1]}</span>`).join('')}</div></div><button class="st" data-st="${p.id}">Pendiente</button></article>`)));
   $('#weeks').append(d);}
 let fRed='Todas',fFmt='Todos'; const tools=$('#tools');
-['Todas',...Object.keys(cn)].forEach(r=>tools.append(el(`<button data-r="${r}" class="${r==='Todas'?'on':''}">${r}</button>`))); tools.append(el('<span class="sep"></span>'));
+['Todas','Instagram','Facebook','LinkedIn','Google Business','TikTok'].forEach(r=>tools.append(el(`<button data-r="${r}" class="${r==='Todas'?'on':''}">${r}</button>`))); tools.append(el('<span class="sep"></span>'));
 ['Todos','Carrusel','Video','Foto fija'].forEach(r=>tools.append(el(`<button data-f="${r}" class="${r==='Todos'?'on':''}">${r}</button>`)));
 tools.addEventListener('click',e=>{const b=e.target.closest('button'); if(!b)return; if(b.dataset.r){fRed=b.dataset.r;tools.querySelectorAll('[data-r]').forEach(x=>x.classList.toggle('on',x===b))} if(b.dataset.f){fFmt=b.dataset.f;tools.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x===b))}
-  document.querySelectorAll('.post').forEach(p=>p.classList.toggle('hide',(fRed!=='Todas'&&p.dataset.red!==fRed)||(fFmt!=='Todos'&&p.dataset.fmt!==fFmt)))});
+  document.querySelectorAll('.post').forEach(p=>p.classList.toggle('hide',(fRed!=='Todas'&&!p.dataset.reds.split('|').includes(fRed))||(fFmt!=='Todos'&&p.dataset.fmt!==fFmt)))});
 const dlg=$('#dlg'); let cur=null;
 $('#weeks').addEventListener('click',e=>{const s=e.target.closest('.st'); if(s){const k='st-'+s.dataset.st; save(k,((state[k]||0)+1)%4); return;}
   const a=e.target.closest('.post'); if(!a)return; const p=POSTS.find(x=>x.id===a.dataset.id); cur=p;
-  $('#dtop').className='top '+p.red; $('#dtop').innerHTML=`<small style="font-weight:700;letter-spacing:.08em">${DIA[p.dia]} ${p.fecha.toUpperCase()} · ${p.red.toUpperCase()}</small><h3>${p.tema}</h3>`;
-  $('#ddl').innerHTML=`<dt>Formato</dt><dd>${p.formato}</dd><dt>Red principal</dt><dd>${p.red}</dd><dt>Sale en</dt><dd>${OUT(p.formato).join(', ')}</dd><dt>Idioma</dt><dd>${LANG[p.idioma]}</dd><dt>Pilar</dt><dd>${p.pilar}</dd><dt>Enfoque</dt><dd>${p.enfoque}</dd><dt>Llamada a la acción</dt><dd>${p.cta}</dd><dt>Estado</dt><dd>${ST[state['st-'+p.id]||0]}</dd>`;
+  $('#dtop').className='top Multi'; $('#dtop').innerHTML=`<small style="font-weight:700;letter-spacing:.08em;color:var(--gold2)">${DIA[p.dia]} ${p.fecha.toUpperCase()} · ${p.formato.toUpperCase()}</small><h3>${p.tema}</h3>`;
+  $('#ddl').innerHTML=`<dt>Formato</dt><dd>${p.formato}</dd><dt>Idioma</dt><dd>${LANG[p.idioma]}</dd><dt>Pilar</dt><dd>${p.pilar}</dd><dt>Enfoque</dt><dd>${p.enfoque}</dd><dt>Llamada a la acción</dt><dd>${p.cta}</dd><dt>Estado</dt><dd>${ST[state['st-'+p.id]||0]}</dd>`; $('#dpubs').innerHTML=`<h4 class="sh">Dónde y cuándo se publica</h4><div class="pubs">${PUBS(p).map(b=>`<div class="pb"><b>${b[2]}</b><span>${DIA[p.dia].slice(0,1)+DIA[p.dia].slice(1).toLowerCase()} ${p.fecha} · ${b[3]} (hora de Nueva York)</span><i>${b[4]}</i></div>`).join('')}</div>`;
   $('#dnote').value=state['nota-'+p.id]||''; dlg.showModal();});
 $('#dclose').onclick=()=>dlg.close(); $('#dsave').onclick=()=>{save('nota-'+cur.id,$('#dnote').value.trim()); dlg.close()};
 function paint(){ document.querySelectorAll('input[data-k]').forEach(i=>i.checked=!!state[i.dataset.k]);
