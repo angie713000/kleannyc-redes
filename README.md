@@ -23,3 +23,14 @@ Ocho fechas del calendario (2, 5, 8, 10, 13, 14, 17 y 19 dic) pasan a la serie �
 ## Calendario ampliado (27 nov 2026)
 
 Se suman 45 piezas del 22 dic al 21 feb (cinco por semana) con humor, captación, checklists, reseñas reales y tiempo recuperado, se reemplazan cuatro piezas de diciembre (9, 12, 16 y 20 dic) y se suman siete saludos de fechas especiales de Nueva York. Resumen en [CALENDARIO-12-SEMANAS.md](CALENDARIO-12-SEMANAS.md); textos en [CONTENIDO.md](CONTENIDO.md); prompts en la pestaña Prompts de la página.
+
+
+---
+
+## Ajuste del 27 nov 2026: arranque limpio el lunes 30 nov, cinco por semana
+
+- La parrilla empieza el lunes 30 nov 2026 y dura 12 semanas (hasta el domingo 21 feb 2027). Se eliminaron de Metricool los borradores del 23 al 29 nov.
+- Cinco publicaciones por semana: lunes, martes, jueves, sábado y domingo. Los saludos de fiestas de Nueva York se suman en su fecha exacta (Hanukkah 4 dic, Navidad 25 dic, Kwanzaa 26 dic, Año Nuevo 1 ene, Martin Luther King Jr. 18 ene, Año Nuevo Lunar 6 feb, Presidents' Day 15 feb).
+- Semanas del 30 nov al 20 dic: se retiran los miércoles y los viernes. Quedan fuera: reseña de R.C. (2 dic, guion 1 en reserva), «3 spots guests always notice» (4 dic), «Semanal, quincenal o mensual» (9 dic), rieles de ventanas (11 dic), «El contratista dijo que estaba limpio» (16 dic) y «¿Visitas en una hora?» (18 dic).
+- Desde el 21 dic: las piezas que iban los miércoles pasan al lunes de esa semana (21 dic, 28 dic, 4, 11, 18 y 25 ene, 1, 8 y 15 feb).
+- Total: 67 piezas (incluye 7 saludos de fiestas).

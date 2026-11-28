@@ -81,3 +81,14 @@ Piezas del calendario ligadas a la temporada: 22 dic (visitas en Navidad), 24 di
 6. Audio de los videos de reseña: se mantiene la mezcla del video de R.C. (voz de presentador, ambiente y música baja) para los siguientes.
 
 Todo está en la pestaña Prompts de la página y en [CONTENIDO.md](CONTENIDO.md). Nada se ha cambiado ni programado en Metricool.
+
+
+---
+
+## Ajuste del 27 nov 2026: arranque limpio el lunes 30 nov, cinco por semana
+
+- La parrilla empieza el lunes 30 nov 2026 y dura 12 semanas (hasta el domingo 21 feb 2027). Se eliminaron de Metricool los borradores del 23 al 29 nov.
+- Cinco publicaciones por semana: lunes, martes, jueves, sábado y domingo. Los saludos de fiestas de Nueva York se suman en su fecha exacta (Hanukkah 4 dic, Navidad 25 dic, Kwanzaa 26 dic, Año Nuevo 1 ene, Martin Luther King Jr. 18 ene, Año Nuevo Lunar 6 feb, Presidents' Day 15 feb).
+- Semanas del 30 nov al 20 dic: se retiran los miércoles y los viernes. Quedan fuera: reseña de R.C. (2 dic, guion 1 en reserva), «3 spots guests always notice» (4 dic), «Semanal, quincenal o mensual» (9 dic), rieles de ventanas (11 dic), «El contratista dijo que estaba limpio» (16 dic) y «¿Visitas en una hora?» (18 dic).
+- Desde el 21 dic: las piezas que iban los miércoles pasan al lunes de esa semana (21 dic, 28 dic, 4, 11, 18 y 25 ene, 1, 8 y 15 feb).
+- Total: 67 piezas (incluye 7 saludos de fiestas).
