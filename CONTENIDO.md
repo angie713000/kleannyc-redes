@@ -790,6 +790,83 @@ Treinta y seis piezas, cuatro por semana (martes, jueves, sábado y domingo). To
 
 ⚠ Reseña real de Google (E.L.). Se omite la frase «Ask for Luis» hasta tener el visto bueno de Luis.
 
+## Fechas especiales de Nueva York (saludos)
+
+Siete saludos que salen el mismo día de la fecha, además de las piezas del calendario. Son imágenes sin oferta, para todas las redes salvo TikTok, y se generan con IA (activar «AI-generated content» al programar). Fechas verificadas: Hanukkah comienza al atardecer del 4 dic y termina el 12 dic; Kwanzaa va del 26 dic al 1 ene; el Año Nuevo Lunar 2027 cae el sábado 6 feb (Año de la Cabra). Los feriados de Navidad, Año Nuevo, Martin Luther King Jr. (lunes 18 ene) y Presidents' Day (lunes 15 feb) caen en días sin otra publicación, salvo Kwanzaa y Año Nuevo Lunar, que se suman a la pieza del día.
+
+| Fecha | Día | Saludo |
+|---|---|---|
+| 4 dic | Vie | Hanukkah |
+| 25 dic | Vie | Navidad |
+| 26 dic | Sáb | Kwanzaa |
+| 1 ene | Vie | Año Nuevo |
+| 18 ene | Lun | Día de Martin Luther King Jr. |
+| 6 feb | Sáb | Año Nuevo Lunar |
+| 15 feb | Lun | Presidents' Day |
+
+### Vie 4 dic · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Happy Hanukkah
+
+> Happy Hanukkah to everyone celebrating in New York and beyond. Wishing you eight nights of light, warmth and time with the people you love.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo: Hanukkah comienza al atardecer del 4 dic (hasta el 12 dic). Se publica al mediodía, antes del encendido.
+
+### Vie 25 dic · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Merry Christmas
+
+> Merry Christmas from all of us at Klean N Green. Wishing you a warm, restful day with the people you love.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo de Navidad (viernes). No lleva oferta.
+
+### Sáb 26 dic · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Happy Kwanzaa
+
+> Happy Kwanzaa to everyone celebrating. Wishing you a week of unity, creativity and joy.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo: Kwanzaa comienza el 26 dic y termina el 1 ene.
+
+### Vie 1 ene · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Happy New Year
+
+> Happy New Year, New York. Here's to more time for what matters in 2027.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo de Año Nuevo (viernes feriado).
+
+### Lun 18 ene · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Honoring Dr. Martin Luther King Jr.
+
+> Today we honor Dr. Martin Luther King Jr. and the spirit of service. Wishing you a meaningful day.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo sobrio por el Día de Martin Luther King Jr. (lunes feriado), sin oferta ni humor.
+
+### Sáb 6 feb · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Happy Lunar New Year
+
+> Happy Lunar New Year to everyone celebrating in New York and around the world. Wishing you a year of health, prosperity and fresh starts.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo: Año Nuevo Lunar (sábado 6 feb, Año de la Cabra). Muy presente en Nueva York.
+
+### Lun 15 feb · Fecha especial · imagen
+**Red principal:** Instagram · **Gancho:** Happy Presidents' Day
+
+> Happy Presidents' Day. Enjoy your day off, we've got the rest.
+
+Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Saludo por Presidents' Day (lunes feriado). Cierra el fin de semana largo del 13 feb.
+
 ## Revisión de coherencia con la web
 
 **Coincide:** teléfono (347) 883-4766, las cinco zonas, frecuencias semanal/quincenal/mensual, servicio fuera de horario, productos no tóxicos y biodegradables, checklist por propiedad, y todos los enlaces.

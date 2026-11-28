@@ -1,6 +1,6 @@
 # Klean N Green NYC · Calendario ampliado a 13 semanas (23 nov 2026 – 21 feb 2027)
 
-La parrilla pasa de 28 a 64 publicaciones. Las cuatro primeras semanas siguen siendo una publicación diaria; de la semana 5 a la 13 salen cuatro por semana (martes, jueves, sábado y domingo). Las ideas de las semanas 5 a 13 son una propuesta para revisar con datos de Metricool al cierre de enero; no es un compromiso cerrado.
+La parrilla pasa de 28 a 71 publicaciones: 28 de la fase diaria, 36 nuevas y 7 saludos de fechas especiales. Las cuatro primeras semanas siguen siendo una publicación diaria; de la semana 5 a la 13 salen cuatro por semana (martes, jueves, sábado y domingo). Las ideas de las semanas 5 a 13 son una propuesta para revisar con datos de Metricool al cierre de enero; no es un compromiso cerrado.
 
 ## Fórmula de las piezas que captan clientes
 
@@ -41,13 +41,29 @@ Formatos: 10 videos (con TikTok), 10 carruseles y 16 imágenes.
 - Nada de «antes y después» falso; no se muestran resultados que no existan.
 - Las reseñas se citan tal cual y con iniciales; «Ask for Luis» solo con el visto bueno de Luis.
 
-## Pendientes de decisión del equipo
+## Fechas especiales de Nueva York
 
-1. Cadencia: cuatro por semana desde el 22 dic (en lugar de diaria).
-2. Oferta de entrada, capacidad real de diciembre y fechas de reserva (24 dic, 11 feb).
-3. Beneficio concreto de los referidos (28 ene) y mecánica del regalo de tiempo (12 dic, 14 feb).
-4. Visto bueno de Luis para citarlo por nombre (17 dic y reseña de E.L. del 21 feb).
-5. Cifra de reseñas: la web muestra 53 y la parrilla antigua decía 46; las piezas nuevas no citan el número.
-6. Si las piezas de reseña de video (serie «What our clients say») mantienen la mezcla de voz, ambiente y música usada en el video de R.C.
+Los saludos salen el mismo día y no llevan oferta. Detalle y textos en [CONTENIDO.md](CONTENIDO.md).
+
+| Fecha | Fecha especial |
+|---|---|
+| Vie 4 dic | Hanukkah (comienza al atardecer; termina el 12 dic) |
+| Vie 25 dic | Navidad |
+| Sáb 26 dic | Kwanzaa (26 dic – 1 ene) |
+| Vie 1 ene | Año Nuevo |
+| Lun 18 ene | Día de Martin Luther King Jr. |
+| Sáb 6 feb | Año Nuevo Lunar (Año de la Cabra) |
+| Lun 15 feb | Presidents' Day |
+
+Piezas del calendario ligadas a la temporada: 22 dic (visitas en Navidad), 24 dic (Nochebuena), 31 dic (cuenta regresiva), 2 feb (Día de la Marmota), 9 y 14 feb (San Valentín) y 13 feb (fin de semana largo).
+
+## Decisiones tomadas (27 nov 2026)
+
+1. Cadencia: cuatro por semana desde el 22 dic, más los saludos de fechas especiales.
+2. Ofertas: no se inventa ningún descuento. Las piezas de captación ofrecen cotización gratuita sin compromiso y reserva anticipada; la capacidad real de diciembre se confirma con el equipo antes de programar el 24 dic y el 11 feb.
+3. Referidos (28 ene) y regalo de tiempo (12 dic, 14 feb): el texto invita a escribir y no promete ningún beneficio hasta que el equipo defina uno.
+4. Luis: se omite «Ask for Luis» en las piezas nuevas; la pieza del 17 dic de la serie de reseñas sigue necesitando su visto bueno.
+5. Reseñas: las piezas nuevas no citan el número de reseñas; la web muestra 53.
+6. Audio de los videos de reseña: se mantiene la mezcla del video de R.C. (voz de presentador, ambiente y música baja) para los siguientes.
 
 Todo está en la pestaña Prompts de la página y en [CONTENIDO.md](CONTENIDO.md). Nada se ha cambiado ni programado en Metricool.
