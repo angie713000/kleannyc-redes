@@ -1,6 +1,6 @@
 # Klean N Green NYC · Estrategia y parrilla de contenido
 
-Página interactiva con el brief de marca, la estrategia de marketing, el plan de 90 días y el calendario de publicaciones (23 nov – 20 dic 2026).
+Página interactiva con el brief de marca, la estrategia de marketing, el plan de 90 días y el calendario de publicaciones (23 nov 2026 – 21 feb 2027).
 
 El avance (casillas, estado y notas de cada publicación) se guarda en Firestore, en el documento `avance/estado`.
 
@@ -19,3 +19,7 @@ Pestaña "Prompts" en la página (index.html): prompts de imágenes y videos con
 ## Serie de reseñas (27 nov 2026)
 
 Ocho fechas del calendario (2, 5, 8, 10, 13, 14, 17 y 19 dic) pasan a la serie «What our clients say»: reseñas reales de Google dichas por una persona realista generada con Seedance 2.5, con tarjeta de iniciales y la pantalla final de siempre. Los guiones por servicio y su prompt para generar el video en bruto están en la pestaña Prompts; el ajuste del calendario está en [CONTENIDO.md](CONTENIDO.md).
+
+## Calendario ampliado (27 nov 2026)
+
+Se suman 36 piezas del 22 dic al 21 feb (cuatro por semana) con humor, captación, checklists, reseñas reales y tiempo recuperado, y se reemplazan cuatro piezas de diciembre (9, 12, 16 y 20 dic). Resumen en [CALENDARIO-12-SEMANAS.md](CALENDARIO-12-SEMANAS.md); textos en [CONTENIDO.md](CONTENIDO.md); prompts en la pestaña Prompts de la página.

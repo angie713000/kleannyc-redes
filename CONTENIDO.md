@@ -1,4 +1,4 @@
-# Klean N Green NYC · Contenido de la parrilla (27 nov – 20 dic 2026)
+# Klean N Green NYC · Contenido de la parrilla (27 nov 2026 – 21 feb 2027)
 
 Texto de cada pieza tal como está hoy en los borradores de Metricool, con el servicio de la web al que apunta y la revisión de coherencia con kleannyc.com (revisado el 27 nov 2026). Los textos están en inglés porque así se publican.
 
@@ -43,18 +43,18 @@ Enlaces por servicio: residencial `/residential-cleaning/`, comercial `/commerci
 | 6 dic | Dom | Sal, humedad y barro en la entrada | Residencial | Carrusel | ⚠ 3 |
 | 7 dic | Lun | Tus próximos huéspedes ya vienen en camino | Airbnb | Imagen | ✓ |
 | 8 dic | Mar | Professional. Easy to communicate. | Oficinas (TTS Support) | Video + TikTok · serie reseñas | ✓ |
-| 9 dic | Mié | Después de huéspedes o fiesta, reseteamos | Airbnb / residencial | Carrusel | ✓ |
+| 9 dic | Mié | Semanal, quincenal o mensual: ¿qué ritmo te conviene? (reemplazada) | Residencial recurrente | Carrusel | ✓ |
 | 10 dic | Jue | On time. Detailed. Efficient. | Airbnb (M.A.) | Video + TikTok · serie reseñas | ✓ |
 | 11 dic | Vie | El punto que nadie limpia: rieles de ventanas | Residencial (consejo) | Video + TikTok | ⚠ 5 |
-| 12 dic | Sáb | ¿Cuál es el tuyo? | Marca (4 servicios) | Imagen | ⚠ 6 |
+| 12 dic | Sáb | Regala tiempo esta temporada (reemplazada) | Residencial | Foto fija | ✓ |
 | 13 dic | Dom | A few months in. Still fantastic. | Residencial recurrente (L.M.) | Video + TikTok · serie reseñas | ✓ |
 | 14 dic | Lun | Renovation dust. A baby at home. | Post-renovación (C.T.) | Video + TikTok · serie reseñas | ✓ |
 | 15 dic | Mar | Entrega de unidad: 3 controles | Administradores | Video + TikTok | ✓ |
-| 16 dic | Mié | El contratista se fue, el polvo no | Post-construcción | Carrusel | ✓ |
+| 16 dic | Mié | «El contratista dijo que estaba limpio» (reemplazada) | Post-construcción | Foto fija | ✓ |
 | 17 dic | Jue | Ask for Luis. | Trato y respuesta rápida (E.L.) | Video + TikTok · serie reseñas | ⚠ OK de Luis |
 | 18 dic | Vie | ¿Visitas en una hora? Tú cocinas, nosotros limpiamos | Residencial (consejo) | Video + TikTok | ✓ |
 | 19 dic | Sáb | Gracias por 2026 · reseñas cortas | Reseñas (C.H. Team y otras) | Carrusel · serie reseñas | ✓ |
-| 20 dic | Dom | Cuatro servicios, una promesa | Marca y zonas | Carrusel | ⚠ 6 |
+| 20 dic | Dom | Reinicio de oficina de fin de año (reemplazada) | Comercial | Carrusel | ✓ |
 
 Videos con TikTok: 27 nov, 1, 2, 3, 4, 5, 8, 10, 11, 13, 14, 15, 17 y 18 dic (14 en total, más el Reel 1 del 29 nov). Las del 2, 5, 13 y 14 dic son nuevas por ser videos de la serie de reseñas.
 
@@ -183,6 +183,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 4: el 8 de dic es martes. Propuesta: "Start the day ready."
 
 ### Mié 9 dic · Airbnb / residencial · carrusel
+> **Reemplazada el 27 nov (2.ª ronda):** el texto de esta pieza está en «Reemplazos de diciembre». Lo que sigue es el borrador anterior de Metricool.
+
 > **After guests or a party, you rest and we reset.**
 > Kitchen, living areas, bathrooms and beds, ready for the next check-in.
 
@@ -209,6 +211,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 5: los rieles de ventanas no figuran en el servicio residencial. Propuesta: "Or let us handle the rest."
 
 ### Sáb 12 dic · Marca · imagen
+> **Reemplazada el 27 nov (2.ª ronda):** el texto de esta pieza está en «Reemplazos de diciembre». Lo que sigue es el borrador anterior de Metricool.
+
 > **Which one is yours?**
 > Home · Office · Vacation rental · Post-renovation
 > Tell us and we'll give you your time back.
@@ -240,6 +244,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Consejo para administradores; el servicio de la web cubre mudanzas y vivienda corporativa.
 
 ### Mié 16 dic · Post-construcción · carrusel
+> **Reemplazada el 27 nov (2.ª ronda):** el texto de esta pieza está en «Reemplazos de diciembre». Lo que sigue es el borrador anterior de Metricool.
+
 > **The contractor is gone. The dust isn't.**
 > We clean surfaces, windows, kitchens, bathrooms and floors so the space is ready to use.
 
@@ -274,6 +280,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 8: la web muestra "Excellent" con 53 reseñas, no el promedio exacto. Propuesta: "53 Google reviews". La parrilla de GitHub aún dice 46.
 
 ### Dom 20 dic · Marca y zonas · carrusel
+> **Reemplazada el 27 nov (2.ª ronda):** el texto de esta pieza está en «Reemplazos de diciembre». Lo que sigue es el borrador anterior de Metricool.
+
 > **Four services, one promise: your time back.**
 > Home · Office · Vacation rental · Post-renovation
 > Manhattan, Brooklyn, Queens, Jersey City and Hoboken.
@@ -281,6 +289,506 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 6: nombres de servicios, igual que el 12 dic.
 
 ---
+
+## Reemplazos de diciembre (27 nov 2026, 2.ª ronda)
+
+Cuatro piezas de diciembre cambian para sumar captación y humor. Los textos de abajo sustituyen a los borradores anteriores de esas fechas; nada se ha cambiado en Metricool.
+
+| Fecha | Día | Tema | Servicio | Formato | Pilar |
+|---|---|---|---|---|---|
+| 9 dic | Mié | Semanal, quincenal o mensual: ¿qué ritmo te conviene? | Residencial recurrente | Carrusel | Captación directa |
+| 12 dic | Sáb | Regala tiempo esta temporada | Residencial | Foto fija | Captación directa |
+| 16 dic | Mié | «El contratista dijo que estaba limpio» | Post-construcción | Foto fija | Humor y POV |
+| 20 dic | Dom | Reinicio de oficina de fin de año | Comercial | Carrusel | Tiempo recuperado |
+
+### Mié 9 dic · Residencial recurrente · carrusel
+**Red principal:** LinkedIn · **Pilar:** Captación directa · **Gancho:** Weekly, bi-weekly or monthly: which rhythm fits you?
+
+> Weekly, bi-weekly or monthly: which rhythm fits you? Weekly for busy households, kids and pets. Bi-weekly for a steady baseline. Monthly as a reset on top of your own routine.
+> Not sure? We'll build the plan around your home, your schedule and your budget.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+### Sáb 12 dic · Residencial · imagen
+**Red principal:** Facebook · **Pilar:** Captación directa · **Gancho:** Give the gift of time this season
+
+> Give the gift of time this season.
+> Ask us about gifting a clean home to someone who deserves a break.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+⚠ Captación: regalar tiempo en fiestas. La mecánica concreta del regalo está pendiente de decisión del equipo.
+
+### Mié 16 dic · Post-construcción · imagen
+**Red principal:** LinkedIn · **Pilar:** Humor y POV · **Gancho:** “The contractor said it’s clean.”
+
+> “The contractor said it's clean.”
+> The fine construction dust that settles back down for days says otherwise. We handle the dust, debris and residue so the space is genuinely ready for occupancy.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #PostConstructionCleaning #RenovationCleanup #NYCRealEstate (Instagram suma #InteriorDesign #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/post-renovation-cleaning/
+
+### Dom 20 dic · Comercial · carrusel
+**Red principal:** Instagram · **Pilar:** Tiempo recuperado · **Gancho:** Year-end office reset: start January clean
+
+> Year-end office reset: start January in a clean space.
+> While your team rests, we clean. Daily, weekly or one-time deep clean, around your hours.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+## Extensión 22 dic 2026 – 21 feb 2027 (pendiente de aprobación)
+
+Treinta y seis piezas, cuatro por semana (martes, jueves, sábado y domingo). Todas se generan con IA: se activa «AI-generated content» en Instagram y TikTok al programar. Las tarjetas de reseña llevan citas textuales de kleannyc.com (revisadas el 27 nov 2026) con iniciales y la mención «Google review». Los textos están en inglés porque así se publican.
+
+| Fecha | Día | Tema | Servicio | Formato | Pilar |
+|---|---|---|---|---|---|
+| 22 dic | Mar | POV: tus suegros llegan mañana | Residencial | Video + TikTok | Humor y POV |
+| 24 dic | Jue | En fiestas, una empresa de confianza para tus limpiezas recurrentes | Residencial | Foto fija | Captación directa |
+| 26 dic | Sáb | El día después: sofá, chocolate caliente, sin trapeador | Marca | Foto fija | Tiempo recuperado |
+| 27 dic | Dom | Huéspedes de fiestas se fueron: reset en 6 pasos | Airbnb (consejo) | Carrusel | Consejos con puente |
+| 29 dic | Mar | Mi resolución: dejar de fregar los sábados | Residencial | Video + TikTok | Humor y POV |
+| 31 dic | Jue | Cuenta regresiva con el departamento listo | Marca | Foto fija | Tiempo recuperado |
+| 2 ene | Sáb | Año nuevo, casa fresca: 5 lugares que se olvidan | Residencial (consejo) | Carrusel | Consejos con puente |
+| 3 ene | Dom | Reseña real: cliente recurrente (L.M.) | Residencial recurrente | Foto fija | Confianza y prueba |
+| 5 ene | Mar | El mismo sábado, dos maneras | Residencial | Video + TikTok | Humor y POV |
+| 7 ene | Jue | Año nuevo, nueva rutina: limpieza recurrente de oficina | Comercial | Foto fija | Captación directa |
+| 9 ene | Sáb | Sábado en la mañana: mercado y café, nada que fregar | Marca | Foto fija | Tiempo recuperado |
+| 10 ene | Dom | Reseña real: el iPhone olvidado (A.A.) | Airbnb / vivienda corporativa | Carrusel | Confianza y prueba |
+| 12 ene | Mar | El huésped dejó 5 estrellas. El anfitrión no hizo nada. | Airbnb | Video + TikTok | Humor y POV |
+| 14 ene | Jue | El repaso de 5 minutos antes de cada check-in | Airbnb (consejo) | Carrusel | Consejos con puente |
+| 16 ene | Sáb | Check-out a las 11. Check-in a las 3. Tú: tranquilo. | Airbnb | Video + TikTok | Humor y POV |
+| 17 ene | Dom | Reseña real: prompt, efficient, professional (L.N.) | Residencial / administración | Foto fija | Confianza y prueba |
+| 19 ene | Mar | ¿Quién limpia la cocineta de la oficina? | Comercial | Video + TikTok | Humor y POV |
+| 21 ene | Jue | Checklist de reinicio de oficina al inicio de trimestre | Comercial (consejo) | Carrusel | Consejos con puente |
+| 23 ene | Sáb | Pisos en invierno: lo que dejan la nieve y la sal | Residencial (consejo) | Carrusel | Consejos con puente |
+| 24 ene | Dom | Reseña real: comunicación fácil (M.A.) | Post-construcción / comunicación | Foto fija | Confianza y prueba |
+| 26 ene | Mar | Ordenar para las visitas = esconder cosas | Residencial | Video + TikTok | Humor y POV |
+| 28 ene | Jue | ¿Conoces a alguien que necesite un equipo confiable? | Marca | Foto fija | Captación directa |
+| 30 ene | Sáb | Sábado de frío, manta caliente | Marca | Foto fija | Tiempo recuperado |
+| 31 ene | Dom | Cinco estrellas, en sus palabras | Marca | Carrusel | Confianza y prueba |
+| 2 feb | Mar | Día de la Marmota: el polvo volvió | Residencial | Video + TikTok | Humor y POV |
+| 4 feb | Jue | Obra terminada: 5 preguntas antes de dar el visto bueno | Post-construcción (consejo) | Carrusel | Consejos con puente |
+| 6 feb | Sáb | Lo que se multiplica en los departamentos de NYC | Marca | Carrusel | Humor y POV |
+| 7 feb | Dom | Reseña real: confiabilidad y cuidado (C.T.) | Post-renovación | Foto fija | Confianza y prueba |
+| 9 feb | Mar | Plan de San Valentín: cena, no fregar | Residencial | Video + TikTok | Humor y POV |
+| 11 feb | Jue | Anfitriones: reserva tus turnos de primavera | Airbnb | Foto fija | Captación directa |
+| 13 feb | Sáb | Fin de semana largo: viaje, caminata y brunch | Marca | Foto fija | Tiempo recuperado |
+| 14 feb | Dom | Un hogar limpio también es un regalo | Residencial | Foto fija | Captación directa |
+| 16 feb | Mar | Día de inspección: aprobado | Comercial / administración | Video + TikTok | Humor y POV |
+| 18 feb | Jue | Administradores: un equipo para todas las unidades | Administradores | Foto fija | Captación directa |
+| 20 feb | Sáb | Antes de primavera: 5 cosas para reservar ahora | Residencial (consejo) | Carrusel | Consejos con puente |
+| 21 feb | Dom | Reseña real: rápidos y siempre buen trabajo (E.L.) | Marca | Foto fija | Confianza y prueba |
+
+#### Semana 5
+
+### Mar 22 dic · Residencial · video
+**Red principal:** TikTok · **Pilar:** Humor y POV · **Gancho:** POV: your in-laws land tomorrow
+
+> POV: your in-laws land tomorrow and you've been holding a mop since lunch.
+> While you wrap gifts, we clean. Booking recurring service before the holidays is the easiest gift you give yourself.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** POV: your in-laws land tomorrow and you've been holding a mop since lunch. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 24 dic · Residencial · imagen
+**Red principal:** Facebook · **Pilar:** Captación directa · **Gancho:** During the holidays, count on a team you trust
+
+> During the holidays, the last thing you want to spend time on is cleaning.
+> Klean N Green offers recurring service for NYC homes: weekly, bi-weekly or monthly, with a trained and background-checked team, non-toxic products and flexible scheduling. While you celebrate, we clean.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+### Sáb 26 dic · Marca · imagen
+**Red principal:** Instagram · **Pilar:** Tiempo recuperado · **Gancho:** The day after: couch, cocoa, no mop
+
+> The day after: couch, cocoa and zero mop.
+> While you rest, we clean. Recurring service for NYC homes, with non-toxic products and a team that shows up when it says it will.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Dom 27 dic · Airbnb (consejo) · carrusel
+**Red principal:** Instagram · **Pilar:** Consejos con puente · **Gancho:** Holiday guests gone? The 6-step host reset
+
+> Holiday guests gone? Here's the 6-step reset: 1) strip and remake the bed, 2) bathroom: mirror, tile, towels, 3) clear and wipe the kitchen, 4) high-touch points like handles, switches and remotes, 5) check under and behind the sofa bed, 6) a final walkthrough with the lights on.
+> Too much for a Sunday? We handle turnovers with a checklist built for your property, so each one matches the last.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+#### Semana 6
+
+### Mar 29 dic · Residencial · video
+**Red principal:** TikTok · **Pilar:** Humor y POV · **Gancho:** My resolution: stop scrubbing on Saturdays
+
+> New Year's resolution #1: no more scrubbing on Saturdays.
+> The only one on the list you can check off today. Recurring service for NYC homes: weekly, bi-weekly or monthly.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** New Year's resolution #1: no more scrubbing on Saturdays. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 31 dic · Marca · imagen
+**Red principal:** Instagram · **Pilar:** Tiempo recuperado · **Gancho:** Midnight countdown, clean apartment
+
+> Ten seconds to midnight, and not one of them spent looking for a sponge.
+> Start the year with your time back. Tell us about your space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Sáb 2 ene · Residencial (consejo) · carrusel
+**Red principal:** Facebook · **Pilar:** Consejos con puente · **Gancho:** New year, fresh home: 5 spots people forget
+
+> New year, fresh home. Five spots people forget: baseboards, air vents, the top of cabinets and fridge, behind the sofa, and the window tracks.
+> Want a deeper reset? We build a plan around your home, your schedule and your budget.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+### Dom 3 ene · Residencial recurrente · imagen
+**Red principal:** Instagram · **Pilar:** Confianza y prueba · **Gancho:** “They’re fantastic.” Recurring client, Google review
+
+> “I've been using Klean and Green for a few months now and they're fantastic.” — L.M., Google review.
+> A few months in, and still fantastic. That's the point of recurring service.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+#### Semana 7
+
+### Mar 5 ene · Residencial · video
+**Red principal:** Instagram · **Pilar:** Humor y POV · **Gancho:** Same Saturday, two ways
+
+> Same Saturday, two ways.
+> One of them has a sponge in it. Recurring service gives you the other one.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** Same Saturday, two ways. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 7 ene · Comercial · imagen
+**Red principal:** LinkedIn · **Pilar:** Captación directa · **Gancho:** New year, new routine: recurring office cleaning
+
+> New year, new routine. A clean office shouldn't depend on someone remembering to take out the trash.
+> Our commercial service is built around your operating hours: daily upkeep, weekly service or a one-time deep clean, with non-toxic, biodegradable products. Your team focuses on the work, we handle the space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+### Sáb 9 ene · Marca · imagen
+**Red principal:** Facebook · **Pilar:** Tiempo recuperado · **Gancho:** Saturday morning: market, coffee, nothing to scrub
+
+> Saturday morning: farmers market, coffee, nothing to scrub.
+> While you're out, we clean. Recurring service for NYC homes.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Dom 10 ene · Airbnb / vivienda corporativa · carrusel
+**Red principal:** Instagram · **Pilar:** Confianza y prueba · **Gancho:** Lost iPhone, found by the cleaners
+
+> “They found my lost items, kept them safe for almost two weeks, and stayed in touch with me constantly.” — A.A., Google review.
+> Turnovers are about more than clean sheets. Honest, careful and in touch is how we work with hosts.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+#### Semana 8
+
+### Mar 12 ene · Airbnb · video
+**Red principal:** TikTok · **Pilar:** Humor y POV · **Gancho:** Guest left 5 stars. Host did nothing.
+
+> Guest left 5 stars. Host did nothing.
+> Leave the turnover to a team that works from a checklist built for your property.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+**TikTok:** Guest left 5 stars. Host did nothing. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 14 ene · Airbnb (consejo) · carrusel
+**Red principal:** Instagram · **Pilar:** Consejos con puente · **Gancho:** The 5-minute walkthrough before every check-in
+
+> The 5-minute walkthrough before every check-in: bed smooth and pillows plumped, bathroom mirror and towels, kitchen counters clear and sink dry, entrance tidy with the keys in place.
+> Want it done for you? We work from a checklist built for your property, so each turnover matches the last.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+### Sáb 16 ene · Airbnb · video
+**Red principal:** Instagram · **Pilar:** Humor y POV · **Gancho:** Check-out 11. Check-in 3. You: calm.
+
+> Check-out at 11. Check-in at 3. You: calm.
+> Fast, efficient turnarounds that fit your calendar, without cutting corners.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+**TikTok:** Check-out at 11. Check-in at 3. You: calm. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Dom 17 ene · Residencial / administración · imagen
+**Red principal:** Facebook · **Pilar:** Confianza y prueba · **Gancho:** “Prompt, efficient, very professional.” Google review
+
+> “They were prompt, efficient, accommodated our schedule and very professional.” — L.N., Google review.
+> Trained, background-checked cleaners and flexible scheduling. That's the standard.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+#### Semana 9
+
+### Mar 19 ene · Comercial · video
+**Red principal:** LinkedIn · **Pilar:** Humor y POV · **Gancho:** Who is wiping the office kitchenette?
+
+> Who's wiping the office kitchenette? Not your team.
+> Discreet, punctual and professional, working around your operations instead of through them.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+**TikTok:** Who's wiping the office kitchenette? Not your team. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 21 ene · Comercial (consejo) · carrusel
+**Red principal:** LinkedIn · **Pilar:** Consejos con puente · **Gancho:** Start-of-quarter office reset checklist
+
+> Start-of-quarter office reset: desks and shared surfaces, meeting rooms and chairs, restrooms and kitchenettes, entryway floors.
+> Want it handled? We build the plan around your space, schedule and budget.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+### Sáb 23 ene · Residencial (consejo) · carrusel
+**Red principal:** Facebook · **Pilar:** Consejos con puente · **Gancho:** Winter floors: what snow and salt leave behind
+
+> Winter floors: boots off at the door and on the mat, mop the entry first and then the rest of the floor.
+> Or skip it. Recurring service for NYC homes, weekly, bi-weekly or monthly.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+### Dom 24 ene · Post-construcción / comunicación · imagen
+**Red principal:** Instagram · **Pilar:** Confianza y prueba · **Gancho:** “Communicating with the company was easy.” Google review
+
+> “Communicating with the company before making a deal was easy too.” — M.A., Google review.
+> Easy to reach, easy to schedule with. Free consultation, no obligation.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #PostConstructionCleaning #RenovationCleanup #NYCRealEstate (Instagram suma #InteriorDesign #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/post-renovation-cleaning/
+
+#### Semana 10
+
+### Mar 26 ene · Residencial · video
+**Red principal:** TikTok · **Pilar:** Humor y POV · **Gancho:** Tidying for guests = hiding things
+
+> Tidying for guests = hiding things under the bed. Cleaning for guests = booking a pro.
+> While you host, we clean.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** Tidying for guests = hiding things under the bed. Cleaning for guests = booking a pro. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 28 ene · Marca · imagen
+**Red principal:** Instagram · **Pilar:** Captación directa · **Gancho:** Know someone who needs a reliable team?
+
+> Know a host, a neighbor or an office that needs a reliable cleaning team? Send them our way.
+> We're easy to reach and easy to schedule with.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Referidos: invitar a recomendar a un anfitrión, vecino u oficina. El beneficio concreto está pendiente de decisión del equipo.
+
+### Sáb 30 ene · Marca · imagen
+**Red principal:** Instagram · **Pilar:** Tiempo recuperado · **Gancho:** Cold Saturday, warm blanket
+
+> Cold Saturday, warm blanket.
+> We handle the rest. Tell us about your space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Dom 31 ene · Marca · carrusel
+**Red principal:** Facebook · **Pilar:** Confianza y prueba · **Gancho:** Five stars, in their words
+
+> Five stars, in their words. Real Google reviews from NYC clients: next-day service on a Sunday, short notice, professional and easy to communicate.
+> Tell us about your space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+#### Semana 11
+
+### Mar 2 feb · Residencial · video
+**Red principal:** Instagram · **Pilar:** Humor y POV · **Gancho:** Groundhog Day: the dust is back
+
+> Groundhog Day, dust edition: you wipe it, it's back.
+> Weekly service gets the last word.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** Groundhog Day, dust edition: you wipe it, it's back. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 4 feb · Post-construcción (consejo) · carrusel
+**Red principal:** LinkedIn · **Pilar:** Consejos con puente · **Gancho:** Renovation done? 5 questions before sign-off
+
+> Renovation done? Five questions before sign-off: windows and frames dust-free, vents, baseboards and light fixtures wiped, floors vacuumed and mopped, kitchen and bathrooms detailed, and the space ready for occupancy.
+> We handle the dust, debris and residue, so what you hand over looks the way it was drawn.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #PostConstructionCleaning #RenovationCleanup #NYCRealEstate (Instagram suma #InteriorDesign #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/post-renovation-cleaning/
+
+### Sáb 6 feb · Marca · carrusel
+**Red principal:** Facebook · **Pilar:** Humor y POV · **Gancho:** Things that multiply in NYC apartments
+
+> Things that multiply in NYC apartments: tote bags, dust bunnies, single socks.
+> Your cleaning to-do list shouldn't be one of them. Tell us about your space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Dom 7 feb · Post-renovación · imagen
+**Red principal:** Instagram · **Pilar:** Confianza y prueba · **Gancho:** “Reliability, responsiveness, and this level of care.”
+
+> “It's rare to find a service that combines reliability, responsiveness, and this level of care.” — C.T., Google review.
+> Trained, background-checked and on time.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+#### Semana 12
+
+### Mar 9 feb · Residencial · video
+**Red principal:** TikTok · **Pilar:** Humor y POV · **Gancho:** Valentine’s plan: dinner, not scrubbing
+
+> Valentine's plan: dinner, not scrubbing.
+> Book your clean before the 14th.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+**TikTok:** Valentine's plan: dinner, not scrubbing. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 11 feb · Airbnb · imagen
+**Red principal:** Instagram · **Pilar:** Captación directa · **Gancho:** Hosts: lock in your spring turnover slots
+
+> Hosts: lock in your spring turnover slots before the busy season.
+> Flexible scheduling built around your check-ins and check-outs.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #AirbnbHost #AirbnbCleaning #VacationRental (Instagram suma #ShortTermRental #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/vacation-rentals-cleaning/
+
+### Sáb 13 feb · Marca · imagen
+**Red principal:** Facebook · **Pilar:** Tiempo recuperado · **Gancho:** Long weekend: trip, hike, brunch
+
+> Long weekend: trip, hike, brunch.
+> We'll handle the clean while you're away.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+### Dom 14 feb · Residencial · imagen
+**Red principal:** Instagram · **Pilar:** Captación directa · **Gancho:** A clean home is a love language
+
+> Give the gift of time. A clean home is a love language.
+> Ask us how to gift a clean to someone who deserves a break.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+⚠ Regalo de tiempo: invitar a regalar una limpieza. La mecánica del regalo está pendiente de decisión del equipo.
+
+#### Semana 13
+
+### Mar 16 feb · Comercial / administración · video
+**Red principal:** LinkedIn · **Pilar:** Humor y POV · **Gancho:** Inspection day: passed
+
+> Inspection day: passed.
+> One reliable team across your units means less coordination for you.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+**TikTok:** Inspection day: passed. Get a quote at kleannyc.com #NYCCleaning #CleaningTok #TimeBack #AIgenerated
+
+### Jue 18 feb · Administradores · imagen
+**Red principal:** LinkedIn · **Pilar:** Captación directa · **Gancho:** Property managers: one team for every unit
+
+> Property managers: one reliable team for every unit.
+> No generic packages. We look at the space, the schedule and the budget, then build the plan around all three.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #OfficeCleaning #CommercialCleaning #FacilitiesManagement (Instagram suma #NYCBusiness #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/commercial-cleaning/
+
+### Sáb 20 feb · Residencial (consejo) · carrusel
+**Red principal:** Facebook · **Pilar:** Consejos con puente · **Gancho:** Before spring: 5 things to book now
+
+> Before spring: five things to book now: windows and tracks, closets and storage, a kitchen deep clean, bathrooms and floors.
+> We build the plan around your home, schedule and budget.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #HomeCleaning #NYCApartment #CleaningTips (Instagram suma #EcoFriendlyCleaning #NYCCleaning #KleanNGreen) · **Enlace:** kleannyc.com/residential-cleaning/
+
+### Dom 21 feb · Marca · imagen
+**Red principal:** Instagram · **Pilar:** Confianza y prueba · **Gancho:** “Quick to respond. Always a great job.” Google review
+
+> “Amazing services! Always quick to respond and always a great job!” — E.L., Google review.
+> Tell us about your space.
+>
+> Tell us about your space. We'll give you your time back.
+
+**Hashtags:** #NYCCleaning #EcoFriendlyCleaning #AirbnbHost (Instagram suma #OfficeCleaning #TimeBack #KleanNGreen) · **Enlace:** kleannyc.com/contact-us/
+
+⚠ Reseña real de Google (E.L.). Se omite la frase «Ask for Luis» hasta tener el visto bueno de Luis.
 
 ## Revisión de coherencia con la web
 
