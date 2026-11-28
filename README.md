@@ -22,4 +22,4 @@ Ocho fechas del calendario (2, 5, 8, 10, 13, 14, 17 y 19 dic) pasan a la serie �
 
 ## Calendario ampliado (27 nov 2026)
 
-Se suman 36 piezas del 22 dic al 21 feb (cuatro por semana) con humor, captación, checklists, reseñas reales y tiempo recuperado, se reemplazan cuatro piezas de diciembre (9, 12, 16 y 20 dic) y se suman siete saludos de fechas especiales de Nueva York. Resumen en [CALENDARIO-12-SEMANAS.md](CALENDARIO-12-SEMANAS.md); textos en [CONTENIDO.md](CONTENIDO.md); prompts en la pestaña Prompts de la página.
+Se suman 45 piezas del 22 dic al 21 feb (cinco por semana) con humor, captación, checklists, reseñas reales y tiempo recuperado, se reemplazan cuatro piezas de diciembre (9, 12, 16 y 20 dic) y se suman siete saludos de fechas especiales de Nueva York. Resumen en [CALENDARIO-12-SEMANAS.md](CALENDARIO-12-SEMANAS.md); textos en [CONTENIDO.md](CONTENIDO.md); prompts en la pestaña Prompts de la página.

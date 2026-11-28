@@ -1,22 +1,24 @@
 # Klean N Green NYC · Calendario ampliado a 13 semanas (23 nov 2026 – 21 feb 2027)
 
-La parrilla pasa de 28 a 71 publicaciones: 28 de la fase diaria, 36 nuevas y 7 saludos de fechas especiales. Las cuatro primeras semanas siguen siendo una publicación diaria; de la semana 5 a la 13 salen cuatro por semana (martes, jueves, sábado y domingo). Las ideas de las semanas 5 a 13 son una propuesta para revisar con datos de Metricool al cierre de enero; no es un compromiso cerrado.
+La parrilla pasa de 28 a 80 publicaciones: 28 de la fase diaria, 45 nuevas y 7 saludos de fechas especiales. Las cuatro primeras semanas siguen siendo una publicación diaria; de la semana 5 a la 13 salen cinco por semana (martes, miércoles, jueves, sábado y domingo). Las ideas de las semanas 5 a 13 son una propuesta para revisar con datos de Metricool al cierre de enero; no es un compromiso cerrado.
 
 ## Fórmula de las piezas que captan clientes
 
 Momento del cliente (fiestas, enero, frío, San Valentín) + prueba real (más de 9 años, asegurados, productos no tóxicos, reseñas de Google; sin «garantizado») + servicio recurrente + «mientras tú [haces otra cosa], nosotros limpiamos» + llamada a la acción (Get a quote, kleannyc.com, WhatsApp (347) 883-4766). «You live. We clean.» queda como gancho secundario de serie; la pantalla final y la línea de la web no cambian.
 
-## Mezcla de las 36 piezas nuevas
+## Mezcla de las 45 piezas nuevas
 
 | Tipo | Piezas | Objetivo |
 |---|---|---|
-| Humor y POV | 11 | Alcance y recuerdo de marca |
-| Reseñas reales (tarjetas) | 7 | Confianza |
-| Consejos y checklists con puente | 7 | Guardados y autoridad |
+| Humor y POV | 12 | Alcance y recuerdo de marca |
+| Reseñas y pruebas | 9 | Confianza |
+| Consejos y checklists con puente | 10 | Guardados y autoridad |
 | Tiempo recuperado | 5 | Estilo de vida |
-| Captación directa | 6 | Cotizaciones |
+| Captación directa | 9 | Cotizaciones |
 
-Formatos: 10 videos (con TikTok), 10 carruseles y 16 imágenes.
+Formatos: 10 videos (con TikTok), 15 carruseles y 20 imágenes. Los videos salen en Instagram y Facebook como Reels, LinkedIn, Google Business y TikTok; las fotos y los carruseles salen en Instagram, Facebook, LinkedIn y Google Business, y nunca en TikTok.
+
+**Por qué cinco por semana:** es un ritmo que sostiene una sola persona generando las piezas con IA, cubre los cinco días fuertes de los estudios (martes a jueves en LinkedIn, martes y miércoles en Instagram y Facebook) y deja el fin de semana para los anfitriones. El miércoles es el día de prospección B2B, por eso lleva consejos, pruebas y ofertas para oficinas, administradores y contratistas, sin videos nuevos que pesen en la producción. Se revisa con los datos de Metricool al cierre de enero.
 
 ## Semana por semana
 
@@ -31,6 +33,18 @@ Formatos: 10 videos (con TikTok), 10 carruseles y 16 imágenes.
 | 11 | 1–7 feb | Confianza: reseñas reales y obra terminada | 2 feb Día de la Marmota: el polvo volvió (Humor y POV); 4 feb Obra terminada: 5 preguntas antes de dar el visto bueno (Consejos con puente); 6 feb Lo que se multiplica en los departamentos de NYC (Humor y POV); 7 feb Reseña real: confiabilidad y cuidado (C.T.) (Confianza y prueba) |
 | 12 | 8–14 feb | San Valentín: regala tiempo | 9 feb Plan de San Valentín: cena, no fregar (Humor y POV); 11 feb Anfitriones: reserva tus turnos de primavera (Captación directa); 13 feb Fin de semana largo: viaje, caminata y brunch (Tiempo recuperado); 14 feb Un hogar limpio también es un regalo (Captación directa) |
 | 13 | 15–21 feb | Fin de semana largo y antes de primavera | 16 feb Día de inspección: aprobado (Humor y POV); 18 feb Administradores: un equipo para todas las unidades (Captación directa); 20 feb Antes de primavera: 5 cosas para reservar ahora (Consejos con puente); 21 feb Reseña real: rápidos y siempre buen trabajo (E.L.) (Confianza y prueba) |
+
+## Miércoles añadidos
+
+- 23 dic: ¿Recibes mañana? El reset de 15 minutos (Residencial (consejo), Consejos con puente)
+- 30 dic: Empieza enero con un plan recurrente (Comercial, Captación directa)
+- 6 ene: De vuelta en la oficina: 5 superficies compartidas (Comercial (consejo), Consejos con puente)
+- 13 ene: «Seguro para niños y mascotas»: lo que significa (Residencial / marca, Confianza y prueba)
+- 20 ene: Un checklist de turnover hecho para tu propiedad (Airbnb, Captación directa)
+- 27 ene: Mitos de limpieza: «a mí me parece limpio» (Residencial, Humor y POV)
+- 3 feb: Gimnasios, clínicas y oficinas: más de 9 años (Comercial, Confianza y prueba)
+- 10 feb: ¿Cena en casa? El reset de 20 minutos (Residencial (consejo), Consejos con puente)
+- 17 feb: Remodelaciones: un equipo de limpieza final programable (Post-construcción, Captación directa)
 
 ## Reglas que se mantienen
 
@@ -59,7 +73,7 @@ Piezas del calendario ligadas a la temporada: 22 dic (visitas en Navidad), 24 di
 
 ## Decisiones tomadas (27 nov 2026)
 
-1. Cadencia: cuatro por semana desde el 22 dic, más los saludos de fechas especiales.
+1. Cadencia: cinco por semana desde el 22 dic (se suma el miércoles), más los saludos de fechas especiales.
 2. Ofertas: no se inventa ningún descuento. Las piezas de captación ofrecen cotización gratuita sin compromiso y reserva anticipada; la capacidad real de diciembre se confirma con el equipo antes de programar el 24 dic y el 11 feb.
 3. Referidos (28 ene) y regalo de tiempo (12 dic, 14 feb): el texto invita a escribir y no promete ningún beneficio hasta que el equipo defina uno.
 4. Luis: se omite «Ask for Luis» en las piezas nuevas; la pieza del 17 dic de la serie de reseñas sigue necesitando su visto bueno.
