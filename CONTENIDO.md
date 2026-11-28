@@ -6,6 +6,8 @@ Texto de cada pieza tal como está hoy en los borradores de Metricool, con el se
 
 ## Cómo se arma cada pieza
 
+**Dónde sale cada formato:** los videos salen en Instagram y Facebook (como Reels), LinkedIn, Google Business y TikTok. Las fotos y los carruseles salen en Instagram, Facebook, LinkedIn y Google Business, y nunca en TikTok. La «red principal» de cada pieza solo marca la red de referencia.
+
 | Red | Cierre del texto | Hora (NY) |
 |---|---|---|
 | Google Business | `WhatsApp (347) 883-4766` | 09:30 (objetivo) |
