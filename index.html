@@ -813,13 +813,15 @@ const TXT_IMG=`Text style: headline in Cormorant Garamond SemiBold, deep green #
 const TXT_VID=`Text style: titles appear as clean animated captions that fade in with a gentle upward slide and fade out; headline in Cormorant Garamond SemiBold, deep green #173F24 on a warm white #FAF9F6 panel (or warm white on a deep green #173F24 band); secondary lines in Jost Medium; thin fresh green #4CB748 accent line; lower third, generous margins; correctly spelled, high contrast, no other text anywhere. Do not add an end screen or a logo.`;
 const TECH_IMG=`Technical style: photorealistic documentary photograph, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos. Cleaning products are plain spray bottles without labels and green microfiber cloths. No logos, no brand names, no watermarks.`;
 const TECH_VID=`Technical style: photorealistic, shot like a modern smartphone video with subtle handheld movement, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos; plain unlabeled spray bottles and green microfiber cloths. People move naturally, blink and use their hands; nothing looks frozen. When a person speaks to camera, they use natural gestures and hand movement and an expressive face. No logos, no brand names, no watermarks.`;
+const SIZE_IMG=`Image size by network: Instagram 4:5 vertical, 1080 × 1350 px. Facebook 4:5 vertical, 1080 × 1350 px. LinkedIn 4:5 vertical, 1080 × 1350 px. Google Business 4:3 horizontal, 1200 × 900 px (same scene, recomposed; keep the text inside the central area). Keep every word and the logo area inside a safe margin of about 8% from each edge.`;
+const SIZE_VID_NOTE='Tamaño de salida del video: Reels de Instagram y Facebook, TikTok y LinkedIn en vertical 9:16, 1080 × 1920 px. Se elige en CapCut; no va dentro del prompt de Seedance.';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 function compose(k,day,p){
   const img=day.type==='img', tx=TEXT[k];
   let out='Scene: '+p.t;
   if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+(img?TXT_IMG:TXT_VID);
   else out+='\n\nText on screen: none.';
-  return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG:TECH_VID);
+  return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG+'\n\n'+SIZE_IMG:TECH_VID);
 }
 const LAB={img:'Imagen',vid:'Video',reel:'Reel viral',real:'Material real',done:'Hecho',rev:'Serie reseñas'};
 const PF=[['all','Todo'],['img','Imágenes'],['vid','Videos'],['reel','Reels virales'],['real','Material real'],['rev','Serie reseñas']];
@@ -831,6 +833,7 @@ function render(){
     let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
     x.prompts.forEach((p,i)=>{ const k=x.id+'_'+i; const on=!!state['gen-'+k];
       h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(k,x,p))}</pre></div>`; });
+    if(x.type==='vid'||x.type==='reel') h+=`<p style="font-size:13px;margin:8px 0 0;color:var(--mute)"><b>Tamaño:</b> ${esc(SIZE_VID_NOTE.replace('Tamaño de salida del video: ',''))}</p>`;
     if(x.shots) h+=`<ul class="dots">${x.shots.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
     if(x.type==='rev') h+=`<p style="font-size:13.5px;margin:8px 0 0"><b>Gancho:</b> ${esc(x.overlay)}</p><p style="font-size:13.5px;margin:4px 0 0">El prompt de esta pieza está en la sección <a href="#revs">Serie «What our clients say»</a>.</p>`;
     if(x.type==='real'||x.type==='done') h+=`<p style="font-size:13.5px;margin:8px 0 0"><b>Texto de la pieza:</b> ${esc(x.overlay)}</p>`;
