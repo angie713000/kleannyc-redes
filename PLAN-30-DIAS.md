@@ -28,8 +28,8 @@ Responsables: **Equipo** = Klean N Green; **Claude** = lo prepara o ejecuta Clau
 | # | Tarea | Responsable |
 |---|---|---|
 | 1 | Sustituir los marcadores de posición por fotos y videos reales; reservar el material generado con IA para ilustrar ideas | Equipo graba, Claude edita |
-| 2 | Publicar el antes y después real (2 dic) con permiso del cliente | Equipo |
-| 3 | Convertir 3 o 4 reseñas reales en piezas de prueba social (con el permiso de quien las escribió) | Claude |
+| 2 | Publicar el antes y después real con permiso del cliente, en cuanto lleguen las fotos (el 2 dic pasó a ser el guion 1 de la serie de reseñas) | Equipo |
+| 3 | Serie «What our clients say»: 8 piezas entre el 2 y el 19 dic con reseñas reales de Google (guiones y prompts en la pestaña Prompts). Equipo o Claude genera el video en bruto, Claude lo edita; antes de publicar la del 17 dic, pedir el visto bueno de Luis | Claude (Equipo para el OK de Luis) |
 | 4 | Añadir una línea ecológica (no tóxico, biodegradable, seguro para niños y mascotas) a 8 o 9 piezas | Claude |
 | 5 | Adaptar el texto por red: anfitriones en Instagram y Facebook, gerentes de oficina en LinkedIn, búsqueda local en Google | Claude |
 | 6 | Armar tres listas de prospectos: administradores y coanfitriones de Airbnb, gerentes de oficina, empresas de remodelación y contratistas | Claude investiga, Equipo valida |

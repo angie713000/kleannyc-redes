@@ -15,3 +15,7 @@ Textos de cada pieza y revisión de coherencia con la web: [CONTENIDO.md](CONTEN
 Plan de 30 días para conseguir clientes: [PLAN-30-DIAS.md](PLAN-30-DIAS.md).
 
 Pestaña "Prompts" en la página (index.html): prompts de imágenes y videos con la línea gráfica de la marca, texto en pantalla incluido, entrevistas y material real.
+
+## Serie de reseñas (27 nov 2026)
+
+Ocho fechas del calendario (2, 5, 8, 10, 13, 14, 17 y 19 dic) pasan a la serie «What our clients say»: reseñas reales de Google dichas por una persona realista generada con Seedance 2.5, con tarjeta de iniciales y la pantalla final de siempre. Los guiones por servicio y su prompt para generar el video en bruto están en la pestaña Prompts; el ajuste del calendario está en [CONTENIDO.md](CONTENIDO.md).

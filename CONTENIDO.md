@@ -2,7 +2,7 @@
 
 Texto de cada pieza tal como está hoy en los borradores de Metricool, con el servicio de la web al que apunta y la revisión de coherencia con kleannyc.com (revisado el 27 nov 2026). Los textos están en inglés porque así se publican.
 
-**Estado:** solo lectura. Nada de lo marcado con ⚠ se ha corregido todavía en Metricool ni en la parrilla; está pendiente de aprobación.
+**Estado:** solo lectura, salvo el ajuste del 27 nov (serie de reseñas) descrito abajo. Nada de lo marcado con ⚠ se ha corregido todavía en Metricool ni en la parrilla; está pendiente de aprobación.
 
 ## Cómo se arma cada pieza
 
@@ -36,27 +36,50 @@ Enlaces por servicio: residencial `/residential-cleaning/`, comercial `/commerci
 | 29 nov | Dom | Qué exige un cambio de huésped | Airbnb | Reel 1 (parrilla) / carrusel (Metricool) | ⚠ 1, 10 |
 | 30 nov | Lun | Tu equipo en el negocio, no en los basureros | Comercial | Imagen | ✓ |
 | 1 dic | Mar | Un calendario, menos llamadas | Administradores / vivienda corporativa | Video + TikTok | ✓ |
-| 2 dic | Mié | Antes y después de un trabajo real | Residencial | Fotos reales | ⚠ 2 |
+| 2 dic | Mié | Next day. On a Sunday. | Airbnb (R.C.) | Video + TikTok · serie reseñas | ✓ |
 | 3 dic | Jue | Lo que una limpieza comercial te quita de encima | Comercial | Video + TikTok | ✓ |
 | 4 dic | Vie | Visitas este fin de semana: limpia estos 5 puntos | Residencial (consejo) | Video + TikTok | ✓ |
-| 5 dic | Sáb | Tu sábado, de vuelta | Residencial recurrente | Imagen | ✓ |
+| 5 dic | Sáb | Short notice. Spotless. | Residencial (B.C.) | Video + TikTok · serie reseñas | ✓ |
 | 6 dic | Dom | Sal, humedad y barro en la entrada | Residencial | Carrusel | ⚠ 3 |
 | 7 dic | Lun | Tus próximos huéspedes ya vienen en camino | Airbnb | Imagen | ✓ |
-| 8 dic | Mar | "Monday starts ready" | Oficinas | Video + TikTok | ⚠ 4 |
+| 8 dic | Mar | Professional. Easy to communicate. | Oficinas (TTS Support) | Video + TikTok · serie reseñas | ✓ |
 | 9 dic | Mié | Después de huéspedes o fiesta, reseteamos | Airbnb / residencial | Carrusel | ✓ |
-| 10 dic | Jue | Tú respondes a los huéspedes, nosotros dejamos todo listo | Airbnb | Video + TikTok | ✓ |
+| 10 dic | Jue | On time. Detailed. Efficient. | Airbnb (M.A.) | Video + TikTok · serie reseñas | ✓ |
 | 11 dic | Vie | El punto que nadie limpia: rieles de ventanas | Residencial (consejo) | Video + TikTok | ⚠ 5 |
 | 12 dic | Sáb | ¿Cuál es el tuyo? | Marca (4 servicios) | Imagen | ⚠ 6 |
-| 13 dic | Dom | Cierra el año con una oficina limpia | Comercial | Carrusel | ✓ |
-| 14 dic | Lun | Terminó la obra, el polvo es nuestro | Post-renovación | Imagen | ⚠ 7 |
+| 13 dic | Dom | A few months in. Still fantastic. | Residencial recurrente (L.M.) | Video + TikTok · serie reseñas | ✓ |
+| 14 dic | Lun | Renovation dust. A baby at home. | Post-renovación (C.T.) | Video + TikTok · serie reseñas | ✓ |
 | 15 dic | Mar | Entrega de unidad: 3 controles | Administradores | Video + TikTok | ✓ |
 | 16 dic | Mié | El contratista se fue, el polvo no | Post-construcción | Carrusel | ✓ |
-| 17 dic | Jue | 3 cosas que los anfitriones dejan de hacer | Airbnb | Video + TikTok | ✓ |
+| 17 dic | Jue | Ask for Luis. | Trato y respuesta rápida (E.L.) | Video + TikTok · serie reseñas | ⚠ OK de Luis |
 | 18 dic | Vie | ¿Visitas en una hora? Tú cocinas, nosotros limpiamos | Residencial (consejo) | Video + TikTok | ✓ |
-| 19 dic | Sáb | Gracias por 2026 | Reseñas | Imagen | ⚠ 8 |
+| 19 dic | Sáb | Gracias por 2026 · reseñas cortas | Reseñas (C.H. Team y otras) | Carrusel · serie reseñas | ✓ |
 | 20 dic | Dom | Cuatro servicios, una promesa | Marca y zonas | Carrusel | ⚠ 6 |
 
-Videos con TikTok: 27 nov, 1, 3, 4, 8, 10, 11, 15, 17 y 18 dic (10 en total, más el Reel 1 del 29 nov).
+Videos con TikTok: 27 nov, 1, 2, 3, 4, 5, 8, 10, 11, 13, 14, 15, 17 y 18 dic (14 en total, más el Reel 1 del 29 nov). Las del 2, 5, 13 y 14 dic son nuevas por ser videos de la serie de reseñas.
+
+---
+
+## Serie «What our clients say» (ajuste del 27 nov 2026)
+
+Ocho fechas pasan a ser la serie de reseñas de Google en formato entrevista: una persona realista generada con Seedance 2.5 dice, en inglés, el texto textual de una reseña, y al final aparece la tarjeta animada con solo las iniciales y la pantalla final de siempre. Los guiones y sus prompts están en la pestaña Prompts de la página.
+
+| Fecha | Guion | Servicio | Reseña | Reemplaza |
+|---|---|---|---|---|
+| Mié 2 dic | 1 | Airbnb y alojamientos corporativos | R.C. | Antes y después de un trabajo real (se publica cuando haya fotos reales) |
+| Sáb 5 dic | 2 | Residencial, aviso de último momento | B.C. | Tu sábado, de vuelta |
+| Mar 8 dic | 4 | Oficinas y comercial | TTS Support | Monday starts ready |
+| Jue 10 dic | 6 | Airbnb, equipo y puntualidad | M.A. | Tú respondes a los huéspedes, nosotros dejamos todo listo |
+| Dom 13 dic | 3 | Residencial recurrente | L.M. | Cierra el año con una oficina limpia |
+| Lun 14 dic | 5 | Limpieza post-obra | C.T. | Terminó la obra, el polvo es nuestro |
+| Jue 17 dic | 7 | Trato y respuesta rápida | E.L. | 3 cosas que los anfitriones dejan de hacer (si Luis no da el visto bueno) |
+| Sáb 19 dic | 8 | Carrusel de reseñas cortas | C.H. Team y otras | Gracias por 2026 |
+
+Reglas de la serie:
+- Los videos salen a Instagram y Facebook como Reels, a LinkedIn y a Google, y a TikTok por ser video.
+- Aviso de IA en la descripción (*Real Google review, dramatized with AI.*) y etiqueta de contenido creado con IA al programar en Instagram y TikTok; en TikTok, además, la divulgación comercial.
+- Con música, voz en off y ambiente ya en el archivo (versión sin música disponible si se prefiere el sonido en tendencia).
+- Total de piezas por semana sin cambios: se sustituyen piezas, no se suman.
 
 ---
 
@@ -103,6 +126,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ La web ofrece vivienda corporativa por estancia o recurrente.
 
 ### Mié 2 dic · Residencial · fotos reales
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 1 (R.C.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Before and after of a real job, shared with the client's permission.**
 > That's the time they got back.
 
@@ -127,6 +152,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Consejo general; el servicio sí higieniza puntos de contacto.
 
 ### Sáb 5 dic · Residencial recurrente · imagen
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 2 (B.C.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Saturday is yours again.**
 > Weekly, biweekly or monthly cleaning, on a schedule that fits your life.
 
@@ -145,6 +172,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Reutiliza el título de la página de Airbnb.
 
 ### Mar 8 dic · Oficinas · video
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 4 (TTS Support).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Monday starts ready.**
 > What does office cleaning give back to your team? Time.
 > Nobody stays late to tidy the kitchen or empty the bins. Desks, meeting rooms and restrooms are handled, off-hours if you prefer.
@@ -160,6 +189,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Coincide con "Post-stay reset" y con los post-event clean-ups de la web.
 
 ### Jue 10 dic · Airbnb · video
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 6 (M.A.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Reply to guests. We'll keep it ready.**
 > Hosts: guests often mention cleanliness in their reviews.
 > A turnover with the same checklist every time keeps your standard steady, stay after stay.
@@ -185,12 +216,16 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 6: la web agrupa los servicios como residencial, comercial, post-construcción y Airbnb y vivienda corporativa. Usar los mismos nombres.
 
 ### Dom 13 dic · Comercial · carrusel
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 3 (L.M.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Close the year with a clean office, and without your team staying late.**
 > We work around your hours so your operation isn't interrupted.
 
 ✓ Coincide con "We work around your operations instead of through them".
 
 ### Lun 14 dic · Post-renovación · imagen
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 5 (C.T.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **The work is done. The dust is ours.**
 > Post-renovation cleaning for owners, designers and property managers across NYC.
 
@@ -211,6 +246,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Coincide con "Dusting and surface cleaning" y "Final touches". Nota: en Metricool es carrusel, sin TikTok.
 
 ### Jue 17 dic · Airbnb · video
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 7 (E.L.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Requiere el visto bueno de Luis; si no lo da, vuelve la pieza anterior. Lo que sigue es la pieza anterior.
+
 > **3 things hosts stop doing.**
 > Three things hosts stop doing when we take over.
 > One: chasing someone to clean before check-in. Two: rushing between check-out and check-in. Three: wondering whether every room was checked.
@@ -229,6 +266,8 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Consejo general.
 
 ### Sáb 19 dic · Reseñas · imagen
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 8 (C.H. Team y otras).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+
 > **Thank you for 2026.**
 > 5.0 on Google with 53 reviews, thanks to clients who trusted us with their time.
 
