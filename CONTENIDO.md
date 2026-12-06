@@ -36,13 +36,6 @@ Enlaces por servicio: residencial `/residential-cleaning/`, comercial `/commerci
 | 27 nov | Vie | Tus próximos huéspedes vienen en camino | Airbnb | Video + TikTok | ⚠ 1 |
 | 28 nov | Sáb | El fin de semana largo es para la gente, no para fregar | Residencial | Imagen | ✓ |
 | 29 nov | Dom | Qué exige un cambio de huésped | Airbnb | Reel 1 (parrilla) / carrusel (Metricool) | ⚠ 1, 10 |
-| 30 nov | Lun | Tu equipo en el negocio, no en los basureros | Comercial | Imagen | ✓ |
-| 1 dic | Mar | Un calendario, menos llamadas | Administradores / vivienda corporativa | Video + TikTok | ✓ |
-| 2 dic | Mié | Next day. On a Sunday. | Airbnb (R.C.) | Video + TikTok · serie reseñas | ✓ |
-| 3 dic | Jue | Lo que una limpieza comercial te quita de encima | Comercial | Video + TikTok | ✓ |
-| 4 dic | Vie | Visitas este fin de semana: limpia estos 5 puntos | Residencial (consejo) | Video + TikTok | ✓ |
-| 5 dic | Sáb | Short notice. Spotless. | Residencial (B.C.) | Video + TikTok · serie reseñas | ✓ |
-| 6 dic | Dom | Sal, humedad y barro en la entrada | Residencial | Carrusel | ⚠ 3 |
 | 7 dic | Lun | Tus próximos huéspedes ya vienen en camino | Airbnb | Imagen | ✓ |
 | 8 dic | Mar | Professional. Easy to communicate. | Oficinas (TTS Support) | Video + TikTok · serie reseñas | ✓ |
 | 9 dic | Mié | Semanal, quincenal o mensual: ¿qué ritmo te conviene? (reemplazada) | Residencial recurrente | Carrusel | ✓ |
@@ -68,8 +61,6 @@ Ocho fechas pasan a ser la serie de reseñas de Google en formato entrevista: un
 
 | Fecha | Guion | Servicio | Reseña | Reemplaza |
 |---|---|---|---|---|
-| Mié 2 dic | 1 | Airbnb y alojamientos corporativos | R.C. | Antes y después de un trabajo real (se publica cuando haya fotos reales) |
-| Sáb 5 dic | 2 | Residencial, aviso de último momento | B.C. | Tu sábado, de vuelta |
 | Mar 8 dic | 4 | Oficinas y comercial | TTS Support | Monday starts ready |
 | Jue 10 dic | 6 | Airbnb, equipo y puntualidad | M.A. | Tú respondes a los huéspedes, nosotros dejamos todo listo |
 | Dom 13 dic | 3 | Residencial recurrente | L.M. | Cierra el año con una oficina limpia |
@@ -111,61 +102,6 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 
 **Parrilla de GitHub (decidido):** Reel 1 "Checkout 11:00 AM. Check-in 3:00 PM." (19,7 s, sin música).
 ⚠ 1: "Restock" y "final walk-through". ⚠ 10: el borrador de Metricool todavía no refleja el Reel 1; hay que reemplazarlo.
-
-### Lun 30 nov · Comercial · imagen
-> **Your team on what moves the business, not on the trash cans.**
-> Office and building cleaning on daily, weekly or custom schedules, including off-hours so your operation isn't interrupted.
-
-✓ Coincide con "Daily, weekly or custom schedules" y "Off-hours service available".
-
-### Mar 1 dic · Administradores · video
-> **One calendar. Fewer calls.**
-> Managing units through year-end? Build one cleaning calendar.
-> List each unit's turnover and vacancy dates, book the cleans before the holidays, and send the access details once.
-> One calendar, fewer calls, and more time for your tenants.
-> AI-generated video.
-
-✓ La web ofrece vivienda corporativa por estancia o recurrente.
-
-### Mié 2 dic · Residencial · fotos reales
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 1 (R.C.).** Pieza de la serie de reseñas de una fecha ya pasada (no se publicó); su texto sigue pendiente. Lo que sigue es la pieza anterior.
-
-> **Before and after of a real job, shared with the client's permission.**
-> That's the time they got back.
-
-⚠ 2: requiere fotos reales y permiso del cliente. Si no hay material, cambiar la pieza.
-
-### Jue 3 dic · Comercial · video
-> **What a commercial clean takes off your plate.**
-> What does a commercial clean actually take off your plate?
-> Desks, meeting rooms, kitchens, restrooms, lobbies and floors, on a schedule that fits your operating hours.
-> Daily, weekly or custom, and nobody on your team has to ask who is emptying the trash.
-> AI-generated video.
-
-✓ Todo figura en "What we cover".
-
-### Vie 4 dic · Residencial (consejo) · video
-> **Guests this weekend? Wipe these 5.**
-> Guests this weekend? Start with the spots everyone touches.
-> Door handles, light switches, faucets, remote controls and the fridge handle. Five minutes, big difference.
-> Or hand the whole clean to us and spend that day with your family.
-> AI-generated video.
-
-✓ Consejo general; el servicio sí higieniza puntos de contacto.
-
-### Sáb 5 dic · Residencial recurrente · imagen
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 2 (B.C.).** Pieza de la serie de reseñas de una fecha ya pasada (no se publicó); su texto sigue pendiente. Lo que sigue es la pieza anterior.
-
-> **Saturday is yours again.**
-> Weekly, biweekly or monthly cleaning, on a schedule that fits your life.
-
-✓ Coincide con la web.
-
-### Dom 6 dic · Residencial · carrusel
-> **Winter brings salt, damp and mud into your entryway.**
-> We take care of floors, mats and rugs so you don't have to.
-
-⚠ 3: la web menciona pisos y entradas, no tapetes ni alfombras en el servicio residencial. Propuesta: "floors and entryways".
 
 ### Lun 7 dic · Airbnb · imagen
 > **Your next guests are already on their way. We'll have it ready.**
@@ -839,22 +775,12 @@ Siete saludos que salen el mismo día de la fecha, además de las piezas del cal
 
 | Fecha | Día | Saludo |
 |---|---|---|
-| 4 dic | Vie | Hanukkah |
 | 25 dic | Vie | Navidad |
 | 26 dic | Sáb | Kwanzaa |
 | 1 ene | Vie | Año Nuevo |
 | 18 ene | Lun | Día de Martin Luther King Jr. |
 | 6 feb | Sáb | Año Nuevo Lunar |
 | 15 feb | Lun | Presidents' Day |
-
-### Vie 4 dic · Fecha especial · imagen
-**Red principal:** Instagram · **Gancho:** Happy Hanukkah
-
-> Happy Hanukkah to everyone celebrating in New York and beyond. Wishing you eight nights of light, warmth and time with the people you love.
-
-Va sin oferta ni llamada a cotizar en el texto. Hashtags: #NYCCleaning #KleanNGreen · **Enlace:** kleannyc.com/contact-us/
-
-⚠ Saludo: Hanukkah comienza al atardecer del 4 dic (hasta el 12 dic). Se publica al mediodía, antes del encendido.
 
 ### Vie 25 dic · Fecha especial · imagen
 **Red principal:** Instagram · **Gancho:** Merry Christmas

@@ -85,7 +85,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px}
 </style></head><body>
 <nav><div class="wrap"><b id="brand"></b><a href="#resumen">Resumen</a><a href="#brief">Brief</a><a href="#publico">Público</a><a href="#redes">Redes</a><a href="#estrategia">Estrategia</a><a href="#plan">Plan 90 días</a><a href="#calendario">Calendario</a><a href="#prompts">Prompts</a><a href="#pendientes">Pendientes</a><span id="sync">Guardado en este navegador</span></div></nav>
 <header><div class="wrap"><div class="kick">Estrategia de redes sociales</div><h1 id="h1"></h1><p class="sub">Estrategia de marketing y parrilla de contenido</p><div class="chips" id="chips"></div>
-<div class="period"><small>PERIODO DE PUBLICACIÓN</small><b>23 de noviembre de 2026 – 21 de febrero de 2027</b><small>Diario hasta el 20 dic · luego 4 por semana · una red distinta cada día</small></div></div></header>
+<div class="period"><small>PERIODO DE PUBLICACIÓN</small><b>7 de diciembre de 2026 – 21 de febrero de 2027</b><small>Diario hasta el 20 dic · luego 4 por semana · una red distinta cada día</small></div></div></header>
 <section id="resumen"><div class="wrap"><div class="kick">Resumen ejecutivo</div><h2>Las cuatro decisiones clave</h2><p class="lead" id="sumlead"></p><div class="grid g4" id="cards"></div>
 <div class="grid g2" style="margin-top:14px"><div class="card"><h3>Qué encontré en la web</h3><ul class="dots" id="found"></ul></div><div class="card"><h3>Qué resolver antes del lunes 23</h3><ul class="dots" id="todo"></ul></div></div></div></section>
 <section id="brief"><div class="wrap"><div class="kick">Brief de marca</div><h2 id="briefh"></h2><div class="grid g3" id="briefg"></div><div class="grid" style="grid-template-columns:repeat(5,1fr);margin-top:14px;text-align:center" id="nums"></div></div></section>
@@ -144,14 +144,14 @@ const D={"dark": "#173F24", "mid": "#2E7D32", "accent": "#4CB748", "light": "#DC
 const $=s=>document.querySelector(s), el=h=>{const t=document.createElement('template');t.innerHTML=h.trim();return t.content.firstChild}, li=a=>a.map(t=>`<li>${t}</li>`).join('');
 const NETC={LinkedIn:'--li',Instagram:'--ig',TikTok:'--tt',Facebook:'--fb'}, LANG={ES:'Español',EN:'Inglés'};
 const OUT=f=>f==='Video'?['Instagram (Reel)','Facebook (Reel)','LinkedIn','Google Business','TikTok']:['Instagram','Facebook','LinkedIn','Google Business'];
-const MOS={nov:11,dic:12,ene:1,feb:2}; const dv=d=>{const q=d.split(' '),mm=MOS[q[1]];return Date.UTC(mm>=11?2026:2027,mm-1,+q[0])}; const wkOf=d=>Math.floor((dv(d)-Date.UTC(2026,10,30))/864e5/7)+1;
+const MOS={nov:11,dic:12,ene:1,feb:2}; const dv=d=>{const q=d.split(' '),mm=MOS[q[1]];return Date.UTC(mm>=11?2026:2027,mm-1,+q[0])}; const wkOf=d=>Math.floor((dv(d)-Date.UTC(2026,11,7))/864e5/7)+1; const DROPD=new Set(['30 nov','1 dic','2 dic','3 dic','4 dic','5 dic','6 dic']);
 const OFF=new Set(["p01", "p02", "p03", "p04", "p05", "p06", "p07", "p10", "p12", "p17", "p19", "p24", "p26"]);
-const POSTS=D.posts.map((p,i)=>({id:'p'+String(i+1).padStart(2,'0'),fecha:p[0],dia:p[1],red:p[2],formato:p[3],idioma:p[4],pilar:p[5],tema:p[6],enfoque:p[7],cta:p[8],semana:wkOf(p[0])})).filter(p=>!OFF.has(p.id));
+const POSTS=D.posts.map((p,i)=>({id:'p'+String(i+1).padStart(2,'0'),fecha:p[0],dia:p[1],red:p[2],formato:p[3],idioma:p[4],pilar:p[5],tema:p[6],enfoque:p[7],cta:p[8],semana:wkOf(p[0])})).filter(p=>!OFF.has(p.id)&&!DROPD.has(p.fecha));
 const cnt=k=>POSTS.reduce((o,p)=>(o[p[k]]=(o[p[k]]||0)+1,o),{}); const cn=cnt('red'), cf=cnt('formato'), cl=cnt('idioma');
 const mainLang=Object.keys(cl).sort((a,b)=>cl[b]-cl[a])[0];
-$('#brand').innerHTML=`${D.title[0]} <span>${D.title[1]}</span>`; $('#h1').innerHTML=`${D.title[0]} <span>${D.title[1]}</span>`; $('#foot').textContent=D.name+' · Estrategia de marketing y parrilla de contenido · 30 nov 2026 – 21 feb 2027';
+$('#brand').innerHTML=`${D.title[0]} <span>${D.title[1]}</span>`; $('#h1').innerHTML=`${D.title[0]} <span>${D.title[1]}</span>`; $('#foot').textContent=D.name+' · Estrategia de marketing y parrilla de contenido · 7 dic 2026 – 21 feb 2027';
 Object.keys(cn).sort((a,b)=>cn[b]-cn[a]).forEach(n=>$('#chips').append(el(`<span class="chip ${n}">${n}</span>`)));
-$('#sumlead').innerHTML=D.summary_lead; D.cards[3]=[String(POSTS.length),'Publicaciones en 12 semanas',`Cinco por semana (lun, mar, jue, sáb, dom) y saludos en las fechas especiales de Nueva York: ${cf['Carrusel']||0} carruseles, ${cf['Video']||0} videos y ${cf['Foto fija']||0} fotos fijas.`];
+$('#sumlead').innerHTML=D.summary_lead; D.cards[3]=[String(POSTS.length),'Publicaciones en 11 semanas',`Cinco por semana (lun, mar, jue, sáb, dom) y saludos en las fechas especiales de Nueva York: ${cf['Carrusel']||0} carruseles, ${cf['Video']||0} videos y ${cf['Foto fija']||0} fotos fijas.`];
 D.cards.forEach(c=>$('#cards').append(el(`<div class="card dark"><div class="big">${c[0]}</div><div class="lab">${c[1]}</div><p>${c[2]}</p></div>`)));
 $('#found').innerHTML=li(D.found); $('#todo').innerHTML=li(D.todo); $('#briefh').textContent='Quién es '+D.name;
 $('#briefg').append(el(`<div class="card dark" style="grid-row:span 3"><blockquote>“${D.quote}”</blockquote><div class="lab" style="margin-top:14px">${D.quote_label||'Promesa de marca'}</div><div class="lab" style="margin-top:20px">Paleta</div><div class="sw">${D.palette.map(p=>`<i style="background:${p[0]}"></i>`).join('')}</div><p style="font-size:12px">${D.palette.map(p=>p[1]+' '+p[0]).join(' · ')}</p><div class="lab" style="margin-top:20px">Tipografía</div><p style="font-family:var(--hf);font-size:22px;color:#fff;margin:0">${D.fonts[0]}</p><p style="margin:0">${D.fonts[1]}</p></div>`));
@@ -192,7 +192,7 @@ const PUBS=p=>{const v=p.formato==='Video',c=p.formato==='Carrusel';return [
  ['FB','FB','Facebook','12:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')],
  ['IG','IG','Instagram','13:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')]].concat(v?[['TT','TT','TikTok','18:00','Video 9:16']]:[]);};
 const DIA={Lun:'LUNES',Mar:'MARTES','Mié':'MIÉRCOLES',Jue:'JUEVES',Vie:'VIERNES','Sáb':'SÁBADO',Dom:'DOMINGO'};
-for(let w=1;w<=12;w++){const d=el(`<div class="week"><h3>Semana ${w} <small>· ${D.themes[w-1]}</small></h3><div class="days"></div></div>`);
+for(let w=1;w<=11;w++){const d=el(`<div class="week"><h3>Semana ${w} <small>· ${D.themes[w]}</small></h3><div class="days"></div></div>`);
   POSTS.filter(p=>p.semana===w).sort((a,b)=>dv(a.fecha)-dv(b.fecha)).forEach(p=>d.querySelector('.days').append(el(`<article class="post" data-id="${p.id}" data-reds="${PUBS(p).map(b=>b[2]).join('|')}" data-fmt="${p.formato}"><div class="top Multi"><small>${DIA[p.dia]}</small><b>${p.fecha}</b></div><div class="body"><div class="fmt">${p.formato}${p.idioma!==mainLang?' · '+p.idioma:''}</div><div class="pil">${p.pilar}</div><h4>${p.tema}</h4><div>${PUBS(p).map(b=>`<span class="mini ${b[0]}">${b[1]}</span>`).join('')}</div></div><button class="st" data-st="${p.id}">Pendiente</button></article>`)));
   $('#weeks').append(d);}
 let fRed='Todas',fFmt='Todos'; const tools=$('#tools');
@@ -962,7 +962,7 @@ let pf='all'; const tl=document.getElementById('ptools');
 function tools(){ tl.innerHTML=PF.map(f=>`<button data-pf="${f[0]}" class="${pf===f[0]?'on':''}">${f[1]}</button>`).join(''); }
 function render(){
   const L=document.getElementById('plist'); L.innerHTML='';
-  DAYS.forEach(x=>{ if(pf!=='all'&&x.type!==pf) return;
+  DAYS.forEach(x=>{ if(DROPD.has(x.d)) return; if(pf!=='all'&&x.type!==pf) return;
     let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
     x.prompts.forEach((p,i)=>{ const k=x.id+'_'+i; const on=!!state['gen-'+k];
       h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(k,x,p))}</pre></div>`; });
@@ -974,14 +974,14 @@ function render(){
     const c=document.createElement('article'); c.className='pcard'; c.innerHTML=h; L.appendChild(c); });
   count();
 }
-function count(){ let t=0,d=0; DAYS.forEach(x=>x.prompts.forEach((p,i)=>{t++; if(state['gen-'+x.id+'_'+i])d++;}));
+function count(){ let t=0,d=0; DAYS.filter(x=>!DROPD.has(x.d)).forEach(x=>x.prompts.forEach((p,i)=>{t++; if(state['gen-'+x.id+'_'+i])d++;}));
   document.getElementById('ptxt').textContent=d+'/'+t; document.getElementById('pbar').style.width=(t?d/t*100:0)+'%'; }
 window.paintPrompts=count; window.KN={DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,SIZE:SIZE_VID_NOTE};
 document.getElementById('pint').innerHTML=INTERVIEWS.map(i=>`<div class="card"><h3>${esc(i.t)}</h3><p style="color:var(--mute)">${esc(i.who)}</p><ul class="dots">${i.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('');
 
 function renderRev(){
   const box=document.getElementById('revlist'); if(!box) return;
-  box.innerHTML=REVIEWS.map(r=>{ const k='rv'+r.n;
+  box.innerHTML=REVIEWS.filter(r=>!DROPD.has(r.d)).map(r=>{ const k='rv'+r.n;
     let h=`<div class="hd"><span class="dt">Guion ${r.n} · ${esc(r.d)}</span><h3>${esc(r.svc)} (${esc(r.who)})</h3></div><div style="margin:6px 0"><span class="ptag rev">Serie reseñas</span><span class="ptag">${esc(r.dow)}</span>${r.ready?'':'<span class="ptag real">Pide OK de Luis</span>'}</div>`;
     h+=`<ul class="dots"><li><b>Escena:</b> ${esc(r.scene)}</li><li><b>Gancho en pantalla:</b> «${esc(r.hook)}»</li><li><b>Habla:</b> <i>${esc(r.say)}</i></li><li><b>Movimiento:</b> ${esc(r.move)}</li>${r.twist?`<li><b>Giro final (opcional):</b> ${esc(r.twist)}</li>`:''}</ul>`;
     if(r.prompt) h+=`<div class="pp"><div class="pt"><span class="pl">Prompt para Seedance 2.5 (video en bruto)</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}"> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(r.prompt)}</pre></div>`;

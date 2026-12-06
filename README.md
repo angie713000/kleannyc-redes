@@ -44,3 +44,7 @@ Se suman 45 piezas del 22 dic al 21 feb (cinco por semana) con humor, captación
 - Del 7 al 20 dic la parrilla coincide con Metricool: Google Business (9:30), Facebook y LinkedIn (12:00) y Instagram (13:00), TikTok (18:00, solo videos). Las de Google Business, Facebook y LinkedIn del 7 al 13 dic y Facebook del 12 dic ya están programadas para salir solas; lo demás sigue como borrador hasta tener el video o la imagen.
 - Serie de reseñas: los textos finales están en [CONTENIDO.md](CONTENIDO.md), sección «Textos de la serie de reseñas». El 17 dic (E.L.) necesita el visto bueno de Luis.
 - El PDF de la parrilla no se regeneró con este ajuste. La extensión del 22 dic al 21 feb sigue pendiente de aprobación.
+
+## Ajuste del 6 dic 2026: se elimina la semana del 30 nov al 6 dic
+
+- Se quitó de la página y de CONTENIDO.md la semana del 30 nov al 6 dic. La parrilla empieza el lunes 7 dic.
