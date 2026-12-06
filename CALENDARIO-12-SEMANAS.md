@@ -92,3 +92,13 @@ Todo está en la pestaña Prompts de la página y en [CONTENIDO.md](CONTENIDO.md
 - Semanas del 30 nov al 20 dic: se retiran los miércoles y los viernes. Quedan fuera: reseña de R.C. (2 dic, guion 1 en reserva), «3 spots guests always notice» (4 dic), «Semanal, quincenal o mensual» (9 dic), rieles de ventanas (11 dic), «El contratista dijo que estaba limpio» (16 dic) y «¿Visitas en una hora?» (18 dic).
 - Desde el 21 dic: las piezas que iban los miércoles pasan al lunes de esa semana (21 dic, 28 dic, 4, 11, 18 y 25 ene, 1, 8 y 15 feb).
 - Total: 67 piezas (incluye 7 saludos de fiestas).
+
+
+---
+
+## Ajuste del 6 dic 2026: la parrilla empieza el lunes 7 dic
+
+- La publicación real arranca el lunes 7 dic 2026 (no el 30 nov). Las piezas del 30 nov al 6 dic no se publicaron y quedan fuera del calendario activo.
+- Del 7 al 20 dic la parrilla coincide con Metricool: Google Business (9:30), Facebook y LinkedIn (12:00) y Instagram (13:00), TikTok (18:00, solo videos). Las de Google Business, Facebook y LinkedIn del 7 al 13 dic y Facebook del 12 dic ya están programadas para salir solas; lo demás sigue como borrador hasta tener el video o la imagen.
+- Serie de reseñas: los textos finales están en [CONTENIDO.md](CONTENIDO.md), sección «Textos de la serie de reseñas». El 17 dic (E.L.) necesita el visto bueno de Luis.
+- El PDF de la parrilla no se regeneró con este ajuste. La extensión del 22 dic al 21 feb sigue pendiente de aprobación.

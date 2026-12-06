@@ -128,7 +128,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ La web ofrece vivienda corporativa por estancia o recurrente.
 
 ### Mié 2 dic · Residencial · fotos reales
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 1 (R.C.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 1 (R.C.).** Pieza de la serie de reseñas de una fecha ya pasada (no se publicó); su texto sigue pendiente. Lo que sigue es la pieza anterior.
 
 > **Before and after of a real job, shared with the client's permission.**
 > That's the time they got back.
@@ -154,7 +154,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Consejo general; el servicio sí higieniza puntos de contacto.
 
 ### Sáb 5 dic · Residencial recurrente · imagen
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 2 (B.C.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 2 (B.C.).** Pieza de la serie de reseñas de una fecha ya pasada (no se publicó); su texto sigue pendiente. Lo que sigue es la pieza anterior.
 
 > **Saturday is yours again.**
 > Weekly, biweekly or monthly cleaning, on a schedule that fits your life.
@@ -174,7 +174,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Reutiliza el título de la página de Airbnb.
 
 ### Mar 8 dic · Oficinas · video
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 4 (TTS Support).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 4 (TTS Support).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Lo que sigue es la pieza anterior.
 
 > **Monday starts ready.**
 > What does office cleaning give back to your team? Time.
@@ -193,7 +193,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Coincide con "Post-stay reset" y con los post-event clean-ups de la web.
 
 ### Jue 10 dic · Airbnb · video
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 6 (M.A.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 6 (M.A.).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Lo que sigue es la pieza anterior.
 
 > **Reply to guests. We'll keep it ready.**
 > Hosts: guests often mention cleanliness in their reviews.
@@ -222,7 +222,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ⚠ 6: la web agrupa los servicios como residencial, comercial, post-construcción y Airbnb y vivienda corporativa. Usar los mismos nombres.
 
 ### Dom 13 dic · Comercial · carrusel
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 3 (L.M.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 3 (L.M.).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Lo que sigue es la pieza anterior.
 
 > **Close the year with a clean office, and without your team staying late.**
 > We work around your hours so your operation isn't interrupted.
@@ -230,7 +230,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Coincide con "We work around your operations instead of through them".
 
 ### Lun 14 dic · Post-renovación · imagen
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 5 (C.T.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 5 (C.T.).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Lo que sigue es la pieza anterior.
 
 > **The work is done. The dust is ours.**
 > Post-renovation cleaning for owners, designers and property managers across NYC.
@@ -254,7 +254,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Coincide con "Dusting and surface cleaning" y "Final touches". Nota: en Metricool es carrusel, sin TikTok.
 
 ### Jue 17 dic · Airbnb · video
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 7 (E.L.).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Requiere el visto bueno de Luis; si no lo da, vuelve la pieza anterior. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 7 (E.L.).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Requiere el visto bueno de Luis; si no lo da, vuelve la pieza anterior. Lo que sigue es la pieza anterior.
 
 > **3 things hosts stop doing.**
 > Three things hosts stop doing when we take over.
@@ -274,7 +274,7 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 ✓ Consejo general.
 
 ### Sáb 19 dic · Reseñas · imagen
-> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 8 (C.H. Team y otras).** Texto de publicación pendiente de redactar; el borrador de Metricool sigue sin cambios. Lo que sigue es la pieza anterior.
+> **Cambio (27 nov): la reemplaza la serie de reseñas, guion 8 (C.H. Team y otras).** Texto final ya cargado en Metricool (6 dic 2026): ver «Textos de la serie de reseñas» más abajo. Lo que sigue es la pieza anterior.
 
 > **Thank you for 2026.**
 > 5.0 on Google with 53 reviews, thanks to clients who trusted us with their time.
@@ -289,6 +289,47 @@ TikTok: *Your next guests are on their way. Step two: kitchen, bathroom and ever
 > Manhattan, Brooklyn, Queens, Jersey City and Hoboken.
 
 ⚠ 6: nombres de servicios, igual que el 12 dic.
+
+---
+
+## Textos de la serie de reseñas (cargados en Metricool el 6 dic 2026)
+
+Las reseñas se citan tal cual y con iniciales. En Instagram y TikTok (video con persona generada con IA) el texto lleva «Real Google review, dramatized with AI.» En Google Business, Facebook y LinkedIn de los días 8, 10 y 13 dic la pieza sale con tarjeta de reseña (imagen fija), por eso esa línea se quitó en esas redes hasta que haya video.
+
+### Mar 8 dic · TTS Support
+> “The team is so professional and easy to communicate. They know what they are doing and get the job done in an efficient and effective manner.” — TTS Support, Google review.
+> Professional. Easy to communicate. Office cleaning, off-hours if you prefer.
+> Real Google review, dramatized with AI.
+
+### Jue 10 dic · M.A.
+> “Great job. The team showed up on time and worked as a unit. They were detailed and efficient.” — M.A., Google review.
+> On time. Detailed. Efficient. Turnovers for hosts and property managers.
+> Real Google review, dramatized with AI.
+
+### Dom 13 dic · L.M.
+> “The cleaning is top notch and they're fantastic at following instructions. They are punctual, efficient and they pay attention to detail.” — L.M., Google review.
+> A few months in. Still fantastic. Recurring home cleaning on a schedule that fits your life.
+> Real Google review, dramatized with AI.
+
+### Lun 14 dic · C.T.
+> “Klean-n-Green exceeded every expectation.” — C.T., Google review, after moving into a newly renovated home with a baby.
+> Renovation dust. A baby at home. Post-renovation cleaning for owners, designers and property managers across NYC.
+> Real Google review, dramatized with AI.
+
+⚠ 7: la web habla de remodelación y contratistas como socios, no de diseñadores. Revisar «designers» antes de publicar.
+
+### Jue 17 dic · E.L.
+> “Amazing services! Always quick to respond and always a great job! Highly recommended!” — E.L., Google review.
+> Always quick to respond. Always a great job.
+> Real Google review, dramatized with AI.
+
+Requiere el visto bueno de Luis; si no lo da, vuelve la pieza anterior.
+
+### Sáb 19 dic · Gracias 2026
+> Thank you for 2026. Real Google reviews from the clients who trusted us with their time:
+> “Professional and great customer service!” — C.H. Team
+> “The team is so professional and easy to communicate.” — TTS Support
+> “They are punctual, efficient and they pay attention to detail.” — L.M.
 
 ---
 
