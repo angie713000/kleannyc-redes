@@ -188,8 +188,8 @@ document.addEventListener('change',e=>{const k=e.target.dataset&&e.target.datase
 const NETI={'Instagram':['IG','IG'],'Facebook':['FB','FB'],'LinkedIn':['LI','LI'],'Google Business':['GB','GB'],'TikTok':['TT','TT']};
 const PUBS=p=>{const v=p.formato==='Video',c=p.formato==='Carrusel';return [
  ['GB','GB','Google Business','09:30',v?'Publicación con video o foto':(c?'Publicación con la portada':'Publicación con imagen 4:3')],
- ['LI','LI','LinkedIn','12:00',v?'Video 9:16':(c?'Carrusel en PDF 4:5':'Imagen 4:5')],
- ['FB','FB','Facebook','12:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')],
+ ['LI','LI','LinkedIn','12:00',v?'Video 9:16':(c?'Carrusel en PDF 4:5':'Imagen con enlace 1.91:1 (1200 × 627)')],
+ ['FB','FB','Facebook','12:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen con enlace 1.91:1 (1200 × 630)')],
  ['IG','IG','Instagram','13:00',v?'Reel 9:16':(c?'Carrusel de imágenes 4:5':'Imagen 4:5')]].concat(v?[['TT','TT','TikTok','18:00','Video 9:16']]:[]);};
 const DIA={Lun:'LUNES',Mar:'MARTES','Mié':'MIÉRCOLES',Jue:'JUEVES',Vie:'VIERNES','Sáb':'SÁBADO',Dom:'DOMINGO'};
 for(let w=1;w<=11;w++){const d=el(`<div class="week"><h3>Semana ${w} <small>· ${D.themes[w]}</small></h3><div class="days"></div></div>`);
@@ -233,7 +233,7 @@ function pieceDetail(p){
     h+=`<h4 class="sh">${vid?'Prompts para Seedance 2.5 · un prompt por clip':(day.prompts.length>1?'Prompts del carrusel, imagen por imagen':'Prompt de la imagen')}</h4>`;
     h+=`<p class="nt">${vid?'Cada prompt trae el tamaño de su red: Reels de Instagram y Facebook, TikTok y LinkedIn en 9:16, 1080 × 1920 px.':'Cada prompt trae el tamaño de su red: Instagram, Facebook y LinkedIn 4:5 (1080 × 1350 px); Google Business 4:3 (1200 × 900 px).'}</p>`;
     const nk=vid?'vid':'img', nets=PUBS(p).map(b=>b[2]).filter(n=>K.SZ[nk][n]);
-    day.prompts.forEach((q,i)=>{ (nets.length?nets:['Instagram']).forEach(n=>{ h+=`<div class="il">${esc(q.l)} · ${esc(n)}</div>`+bx(K.compose(day.id+'_'+i,day,q,n)); }); });
+    day.prompts.forEach((q,i)=>{ (nets.length?nets:['Instagram']).forEach(n=>{ h+=`<div class="il">${esc(q.l)} · ${esc(n)}${K.isLink(day,n)?' · enlace 1.91:1':''}</div>`+bx(K.compose(day.id+'_'+i,day,q,n)); }); });
     if(day.shots) h+=`<h4 class="sh">Planos del video</h4><ul class="fi">${day.shots.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
     if(day.note) h+=`<p class="nt">${esc(day.note)}</p>`;
   } else if(day&&(day.type==='real'||day.type==='done')){
@@ -948,6 +948,8 @@ const TXT_VID=`Text style: titles appear as clean animated captions that fade in
 const TECH_IMG=`Technical style: photorealistic documentary photograph, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos. Cleaning products are plain spray bottles without labels and green microfiber cloths. No logos, no brand names, no watermarks.`;
 const TECH_VID=`Technical style: photorealistic, shot like a modern smartphone video with subtle handheld movement, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos; plain unlabeled spray bottles and green microfiber cloths. People move naturally, blink and use their hands; nothing looks frozen. When a person speaks to camera, they use natural gestures and hand movement and an expressive face. No logos, no brand names, no watermarks.`;
 const SIZE_BY={img:{'Instagram':'Image size for Instagram: 4:5 vertical, 1080 × 1350 px.','Facebook':'Image size for Facebook: 4:5 vertical, 1080 × 1350 px.','LinkedIn':'Image size for LinkedIn: 4:5 vertical, 1080 × 1350 px.','Google Business':'Image size for Google Business: 4:3 horizontal, 1200 × 900 px (same scene, recomposed; keep the text inside the central area).'},vid:{'Instagram':'Video size for Instagram Reels: 9:16 vertical, 1080 × 1920 px.','Facebook':'Video size for Facebook Reels: 9:16 vertical, 1080 × 1920 px.','TikTok':'Video size for TikTok: 9:16 vertical, 1080 × 1920 px.','LinkedIn':'Video size for LinkedIn: 9:16 vertical, 1080 × 1920 px.'}};
+const LINK_SZ={'LinkedIn':'Image size for the LinkedIn post that carries a link: 1.91:1 horizontal link-preview image, 1200 × 627 px (same scene recomposed horizontally; keep the text inside the central area).','Facebook':'Image size for the Facebook post that carries a link: 1.91:1 horizontal link-preview image, 1200 × 630 px (same scene recomposed horizontally; keep the text inside the central area).'};
+function isLink(day,net){ const post=POSTS.find(q=>q.fecha===day.d); return day.type==='img'&&!!LINK_SZ[net]&&!!post&&post.formato!=='Carrusel'; }
 const SAFE='Keep every word and the logo area inside a safe margin of about 8% from each edge.';
 const SIZE_VID_NOTE='Tamaño por red: Reels de Instagram y Facebook, TikTok y LinkedIn en vertical 9:16, 1080 × 1920 px. Cada prompt trae el tamaño de su red.';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -956,7 +958,7 @@ function compose(k,day,p,net){
   let out='Scene: '+p.t;
   if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+(img?TXT_IMG:TXT_VID);
   else out+='\n\nText on screen: none.';
-  const sz=SIZE_BY[img?'img':'vid'][net]||SIZE_BY[img?'img':'vid']['Instagram'];
+  const sz=isLink(day,net)?LINK_SZ[net]:(SIZE_BY[img?'img':'vid'][net]||SIZE_BY[img?'img':'vid']['Instagram']);
   return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG+'\n\n'+sz+' '+SAFE:TECH_VID+'\n\n'+sz);
 }
 const LAB={img:'Imagen',vid:'Video',reel:'Reel viral',real:'Material real',done:'Hecho',rev:'Serie reseñas'};
@@ -970,7 +972,7 @@ function render(){
     let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
     const nets=netsOf(x);
     x.prompts.forEach((p,i)=>{ nets.forEach(n=>{ const k=x.id+'_'+i+'_'+n.replace(/ /g,''); const on=!!state['gen-'+k];
-      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)} · ${esc(n)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(x.id+'_'+i,x,p,n))}</pre></div>`; }); });
+      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)} · ${esc(n)}${isLink(x,n)?' · enlace 1.91:1':''}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(x.id+'_'+i,x,p,n))}</pre></div>`; }); });
     if(x.type==='vid'||x.type==='reel') h+=`<p style="font-size:13px;margin:8px 0 0;color:var(--mute)"><b>Tamaño:</b> ${esc(SIZE_VID_NOTE.replace('Tamaño de salida del video: ',''))}</p>`;
     if(x.shots) h+=`<ul class="dots">${x.shots.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
     if(x.type==='rev') h+=`<p style="font-size:13.5px;margin:8px 0 0"><b>Gancho:</b> ${esc(x.overlay)}</p><p style="font-size:13.5px;margin:4px 0 0">El prompt de esta pieza está en la sección <a href="#revs">Serie «What our clients say»</a>.</p>`;
@@ -981,7 +983,7 @@ function render(){
 }
 function count(){ let t=0,d=0; DAYS.filter(x=>!DROPD.has(x.d)).forEach(x=>x.prompts.forEach((p,i)=>netsOf(x).forEach(n=>{t++; if(state['gen-'+x.id+'_'+i+'_'+n.replace(/ /g,'')])d++;})));
   document.getElementById('ptxt').textContent=d+'/'+t; document.getElementById('pbar').style.width=(t?d/t*100:0)+'%'; }
-window.paintPrompts=count; window.KN={DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,SIZE:SIZE_VID_NOTE,SZ:SIZE_BY};
+window.paintPrompts=count; window.KN={DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,isLink:isLink,SIZE:SIZE_VID_NOTE,SZ:SIZE_BY};
 document.getElementById('pint').innerHTML=INTERVIEWS.map(i=>`<div class="card"><h3>${esc(i.t)}</h3><p style="color:var(--mute)">${esc(i.who)}</p><ul class="dots">${i.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('');
 
 function renderRev(){
