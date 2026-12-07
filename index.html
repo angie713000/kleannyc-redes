@@ -986,7 +986,8 @@ const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'
 function compose(k,day,p,net){
   const img=day.type==='img', tx=TEXT[k];
   let out='Scene: '+p.t;
-  if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+(img?TXT_IMG:TXT_VID);
+  if(!img) out+='\n\nNo text, titles, captions, subtitles or logos anywhere in the frame: they are added later in editing.';
+  else if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+TXT_IMG;
   else out+='\n\nText on screen: none.';
   const sz=isLink(day,net)?LINK_SZ[net]:(SIZE_BY[img?'img':'vid'][net]||SIZE_BY[img?'img':'vid']['Instagram']);
   return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG+'\n\n'+sz+' '+SAFE:TECH_VID+'\n\n'+sz);
