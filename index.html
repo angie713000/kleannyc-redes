@@ -232,9 +232,9 @@ function pieceDetail(p){
   } else if(day&&day.prompts&&day.prompts.length){
     const vid=day.type==='vid'||day.type==='reel';
     h+=`<h4 class="sh">${vid?'Prompt del video en bruto (Seedance 2.5) · un prompt por clip':(day.prompts.length>1?'Prompts del carrusel, imagen por imagen':'Prompt de la imagen')}</h4>`;
-    h+=`<p class="nt">${vid?'Un solo prompt por clip: el mismo video sirve para todas las redes (9:16, 1080 × 1920 px).':'Cada prompt trae el tamaño de su red: Instagram, Facebook y LinkedIn 4:5 (1080 × 1350 px); Google Business 4:3 (1200 × 900 px), solo con la imagen de portada del carrusel (Google admite una sola foto, no carruseles).'}</p>`;
-    const nk=vid?'vid':'img', nets=vid?['all']:PUBS(p).map(b=>b[2]).filter(n=>K.SZ[nk][n]);
-    day.prompts.forEach((q,i)=>{ (nets.length?nets:['Instagram']).forEach(n=>{ if(K.gbSkip(day,n,i)) return; h+=`<div class="il">${esc(q.l)} · ${n==='all'?'todas las redes · 9:16':esc(n)}${K.isLink(day,n)?' · enlace 1.91:1':''}</div>`+bx(K.compose(day.id+'_'+i,day,q,n)); }); });
+    h+=`<p class="nt">${vid?'Un solo prompt por clip: el mismo video sirve para todas las redes (9:16, 1080 × 1920 px).':'Un prompt por imagen: en los carruseles el mismo prompt 4:5 (1080 × 1350 px) sirve para LinkedIn, Facebook e Instagram; en fotos fijas cada red trae su tamaño; Google Business 4:3 (1200 × 900 px), solo con la imagen de portada del carrusel (Google admite una sola foto, no carruseles).'}</p>`;
+    const nk=vid?'vid':'img', nets=vid?['all']:K.collapse(day,PUBS(p).map(b=>b[2]).filter(n=>K.SZ[nk][n]));
+    day.prompts.forEach((q,i)=>{ (nets.length?nets:['Instagram']).forEach(n=>{ if(K.gbSkip(day,n,i)) return; h+=`<div class="il">${esc(q.l)} · ${esc(K.netLbl(day,n))}${K.isLink(day,n)?' · enlace 1.91:1':''}</div>`+bx(K.compose(day.id+'_'+i,day,q,n)); }); });
     if(vid) h+=`<h4 class="sh">Prompt de edición · para dárselo a Claude junto con el video en bruto</h4>`+bx(K.editPrompt(day,false));
     if(day.shots) h+=`<h4 class="sh">Planos del video</h4><ul class="fi">${day.shots.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
     if(day.note) h+=`<p class="nt">${esc(day.note)}</p>`;
@@ -1009,15 +1009,18 @@ const LAB={img:'Imagen',vid:'Video',reel:'Reel viral',real:'Material real',done:
 const PF=[['all','Todo'],['img','Imágenes'],['vid','Videos'],['reel','Reels virales'],['real','Material real'],['rev','Serie reseñas']];
 let pf='all'; const tl=document.getElementById('ptools');
 function tools(){ tl.innerHTML=PF.map(f=>`<button data-pf="${f[0]}" class="${pf===f[0]?'on':''}">${f[1]}</button>`).join(''); }
+const isCar=day=>{const po=POSTS.find(q=>q.fecha===day.d);return !!po&&po.formato==='Carrusel';};
+const collapse=(day,ns)=>isCar(day)?ns.filter(n=>n==='Google Business'||n==='Instagram'):ns;
+const netLbl=(day,n)=>n==='all'?'todas las redes · 9:16':(isCar(day)&&n==='Instagram'?'LinkedIn, Facebook e Instagram · 4:5 (mismo prompt)':n);
 const gbSkip=(day,n,i)=>{const po=POSTS.find(q=>q.fecha===day.d);return n==='Google Business'&&!!po&&po.formato==='Carrusel'&&i>0;};
-function netsOf(x){ if(x.type==='vid'||x.type==='reel') return ['all']; const post=POSTS.find(q=>q.fecha===x.d), nk=x.type==='img'?'img':'vid'; const n=(post?PUBS(post).map(b=>b[2]):[]).filter(m=>SIZE_BY[nk][m]); return n.length?n:['Instagram']; }
+function netsOf(x){ if(x.type==='vid'||x.type==='reel') return ['all']; const post=POSTS.find(q=>q.fecha===x.d), nk=x.type==='img'?'img':'vid'; const n=collapse(x,(post?PUBS(post).map(b=>b[2]):[]).filter(m=>SIZE_BY[nk][m])); return n.length?n:['Instagram']; }
 function render(){
   const L=document.getElementById('plist'); L.innerHTML='';
   DAYS.forEach(x=>{ if(DROPD.has(x.d)) return; if(pf!=='all'&&x.type!==pf) return;
     let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
     const nets=netsOf(x);
     x.prompts.forEach((p,i)=>{ nets.forEach(n=>{ if(gbSkip(x,n,i)) return; const k=x.id+'_'+i+'_'+n.replace(/ /g,''); const on=!!state['gen-'+k];
-      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)} · ${n==='all'?'todas las redes · 9:16':esc(n)}${isLink(x,n)?' · enlace 1.91:1':''}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(x.id+'_'+i,x,p,n))}</pre></div>`; }); });
+      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)} · ${esc(netLbl(x,n))}${isLink(x,n)?' · enlace 1.91:1':''}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(x.id+'_'+i,x,p,n))}</pre></div>`; }); });
     if(x.type==='vid'||x.type==='reel'){ const ek='ed_'+x.id; h+=`<div class="pp"><div class="pt"><span class="pl">Prompt de edición · para dárselo a Claude junto con el video en bruto</span><div class="bt"><button type="button" class="cb" data-cp="${ek}">Copiar prompt</button></div></div><pre id="pp_${ek}">${esc(editPrompt(x,false))}</pre></div>`; }
     if(x.type==='vid'||x.type==='reel') h+=`<p style="font-size:13px;margin:8px 0 0;color:var(--mute)"><b>Tamaño:</b> ${esc(SIZE_VID_NOTE.replace('Tamaño de salida del video: ',''))}</p>`;
     if(x.shots) h+=`<ul class="dots">${x.shots.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
@@ -1029,7 +1032,7 @@ function render(){
 }
 function count(){ let t=0,d=0; DAYS.filter(x=>!DROPD.has(x.d)).forEach(x=>x.prompts.forEach((p,i)=>netsOf(x).forEach(n=>{ if(gbSkip(x,n,i)) return; t++; if(state['gen-'+x.id+'_'+i+'_'+n.replace(/ /g,'')])d++;})));
   document.getElementById('ptxt').textContent=d+'/'+t; document.getElementById('pbar').style.width=(t?d/t*100:0)+'%'; }
-window.paintPrompts=count; window.KN={gbSkip:gbSkip,DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,editPrompt:editPrompt,isLink:isLink,SIZE:SIZE_VID_NOTE,SZ:SIZE_BY};
+window.paintPrompts=count; window.KN={collapse:collapse,netLbl:netLbl,gbSkip:gbSkip,DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,editPrompt:editPrompt,isLink:isLink,SIZE:SIZE_VID_NOTE,SZ:SIZE_BY};
 document.getElementById('pint').innerHTML=INTERVIEWS.map(i=>`<div class="card"><h3>${esc(i.t)}</h3><p style="color:var(--mute)">${esc(i.who)}</p><ul class="dots">${i.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('');
 
 function renderRev(){
