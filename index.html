@@ -118,7 +118,7 @@ footer{padding:30px 0;color:var(--mute);font-size:13px}
 <div class="card dark"><h3>Cómo funciona</h3>
 <p>Una persona realista generada con Seedance 2.5 responde, en inglés, a la pregunta «Why did you choose Klean N Green?» con el texto textual de una reseña real de Google. Usted genera el video en bruto con el prompt de cada guion y yo hago todo lo demás.</p>
 <ul class="dots">
-<li><b>El prompt sale limpio:</b> sin textos, sin música, sin tamaños ni duraciones. La pregunta, el gancho, los subtítulos y la tarjeta los pongo yo al editar.</li>
+<li><b>El prompt sale limpio:</b> sin textos, sin música, con el tamaño de cada red y sin duraciones. La pregunta, el gancho, los subtítulos y la tarjeta los pongo yo al editar.</li>
 <li><b>Lo que hago al editar:</b> la pregunta del presentador con la voz de Jax (también en los silencios), gancho en pantalla, subtítulos en inglés, animaciones de la marca, tarjeta de la reseña con cinco estrellas, «Google review» y solo las iniciales, y la pantalla final de siempre con la voz «You focus on what matters. We'll take care of the clean.».</li>
 <li><b>Audio:</b> voz en off, ambiente suave y música de fondo. Entrego también la versión sin música si se prefiere aplicar el sonido en tendencia al programar.</li>
 <li><b>Aviso de IA:</b> va en la descripción de cada publicación (línea de aviso) y con la etiqueta de contenido creado con IA, que se activa al programar en Instagram y TikTok (Facebook la añade por su cuenta). En TikTok se marca además la divulgación comercial.</li>
@@ -226,13 +226,14 @@ function pieceDetail(p){
   const day=K.DAYS.find(x=>x.d===p.fecha), rev=K.REVIEWS.find(r=>r.d===p.fecha);
   if(rev){
     h+=`<h4 class="sh">Guion de la entrevista</h4><ul class="fi"><li><b>Escena:</b> ${esc(rev.scene)}</li><li><b>Gancho en pantalla:</b> «${esc(rev.hook)}»</li><li><b>Habla:</b> ${esc(rev.say)}</li><li><b>Movimiento:</b> ${esc(rev.move)}</li>${rev.twist?`<li><b>Giro final (opcional):</b> ${esc(rev.twist)}</li>`:''}</ul>`;
-    if(rev.prompt) h+=`<h4 class="sh">Prompt para Seedance 2.5 (video en bruto)</h4>${bx(rev.prompt)}`;
+    if(rev.prompt){ h+=`<h4 class="sh">Prompt para Seedance 2.5 (video en bruto) · uno por red</h4>`; PUBS(p).filter(b=>K.SZ.vid[b[2]]).forEach(b=>{ h+=`<div class="il">${b[2]} · ${b[3]}</div>`+bx(rev.prompt+'\n\n'+K.SZ.vid[b[2]]); }); }
     if(rev.note) h+=`<p class="nt">${esc(rev.note)}</p>`;
   } else if(day&&day.prompts&&day.prompts.length){
     const vid=day.type==='vid'||day.type==='reel';
     h+=`<h4 class="sh">${vid?'Prompts para Seedance 2.5 · un prompt por clip':(day.prompts.length>1?'Prompts del carrusel, imagen por imagen':'Prompt de la imagen')}</h4>`;
-    if(vid) h+=`<p class="nt">${esc(K.SIZE)}</p>`;
-    day.prompts.forEach((q,i)=>{ h+=`<div class="il">${esc(q.l)}</div>`+bx(K.compose(day.id+'_'+i,day,q)); });
+    h+=`<p class="nt">${vid?'Cada prompt trae el tamaño de su red: Reels de Instagram y Facebook, TikTok y LinkedIn en 9:16, 1080 × 1920 px.':'Cada prompt trae el tamaño de su red: Instagram, Facebook y LinkedIn 4:5 (1080 × 1350 px); Google Business 4:3 (1200 × 900 px).'}</p>`;
+    const nk=vid?'vid':'img', nets=PUBS(p).map(b=>b[2]).filter(n=>K.SZ[nk][n]);
+    day.prompts.forEach((q,i)=>{ (nets.length?nets:['Instagram']).forEach(n=>{ h+=`<div class="il">${esc(q.l)} · ${esc(n)}</div>`+bx(K.compose(day.id+'_'+i,day,q,n)); }); });
     if(day.shots) h+=`<h4 class="sh">Planos del video</h4><ul class="fi">${day.shots.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
     if(day.note) h+=`<p class="nt">${esc(day.note)}</p>`;
   } else if(day&&(day.type==='real'||day.type==='done')){
@@ -946,26 +947,30 @@ const TXT_IMG=`Text style: headline in Cormorant Garamond SemiBold, deep green #
 const TXT_VID=`Text style: titles appear as clean animated captions that fade in with a gentle upward slide and fade out; headline in Cormorant Garamond SemiBold, deep green #173F24 on a warm white #FAF9F6 panel (or warm white on a deep green #173F24 band); secondary lines in Jost Medium; thin fresh green #4CB748 accent line; lower third, generous margins; correctly spelled, high contrast, no other text anywhere. Do not add an end screen or a logo.`;
 const TECH_IMG=`Technical style: photorealistic documentary photograph, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos. Cleaning products are plain spray bottles without labels and green microfiber cloths. No logos, no brand names, no watermarks.`;
 const TECH_VID=`Technical style: photorealistic, shot like a modern smartphone video with subtle handheld movement, realistic skin, hands and fabrics, real New York City interiors. Cleaners wear plain neutral uniforms with no logos; plain unlabeled spray bottles and green microfiber cloths. People move naturally, blink and use their hands; nothing looks frozen. When a person speaks to camera, they use natural gestures and hand movement and an expressive face. No logos, no brand names, no watermarks.`;
-const SIZE_IMG=`Image size by network: Instagram 4:5 vertical, 1080 × 1350 px. Facebook 4:5 vertical, 1080 × 1350 px. LinkedIn 4:5 vertical, 1080 × 1350 px. Google Business 4:3 horizontal, 1200 × 900 px (same scene, recomposed; keep the text inside the central area). Keep every word and the logo area inside a safe margin of about 8% from each edge.`;
-const SIZE_VID_NOTE='Tamaño de salida del video: Reels de Instagram y Facebook, TikTok y LinkedIn en vertical 9:16, 1080 × 1920 px. Se elige en CapCut; no va dentro del prompt de Seedance.';
+const SIZE_BY={img:{'Instagram':'Image size for Instagram: 4:5 vertical, 1080 × 1350 px.','Facebook':'Image size for Facebook: 4:5 vertical, 1080 × 1350 px.','LinkedIn':'Image size for LinkedIn: 4:5 vertical, 1080 × 1350 px.','Google Business':'Image size for Google Business: 4:3 horizontal, 1200 × 900 px (same scene, recomposed; keep the text inside the central area).'},vid:{'Instagram':'Video size for Instagram Reels: 9:16 vertical, 1080 × 1920 px.','Facebook':'Video size for Facebook Reels: 9:16 vertical, 1080 × 1920 px.','TikTok':'Video size for TikTok: 9:16 vertical, 1080 × 1920 px.','LinkedIn':'Video size for LinkedIn: 9:16 vertical, 1080 × 1920 px.'}};
+const SAFE='Keep every word and the logo area inside a safe margin of about 8% from each edge.';
+const SIZE_VID_NOTE='Tamaño por red: Reels de Instagram y Facebook, TikTok y LinkedIn en vertical 9:16, 1080 × 1920 px. Cada prompt trae el tamaño de su red.';
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
-function compose(k,day,p){
+function compose(k,day,p,net){
   const img=day.type==='img', tx=TEXT[k];
   let out='Scene: '+p.t;
   if(tx&&tx!=='No text.') out+='\n\nText on screen: '+tx+'\n'+(img?TXT_IMG:TXT_VID);
   else out+='\n\nText on screen: none.';
-  return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG+'\n\n'+SIZE_IMG:TECH_VID);
+  const sz=SIZE_BY[img?'img':'vid'][net]||SIZE_BY[img?'img':'vid']['Instagram'];
+  return out+'\n\n'+BRAND+'\n\n'+(img?TECH_IMG+'\n\n'+sz+' '+SAFE:TECH_VID+'\n\n'+sz);
 }
 const LAB={img:'Imagen',vid:'Video',reel:'Reel viral',real:'Material real',done:'Hecho',rev:'Serie reseñas'};
 const PF=[['all','Todo'],['img','Imágenes'],['vid','Videos'],['reel','Reels virales'],['real','Material real'],['rev','Serie reseñas']];
 let pf='all'; const tl=document.getElementById('ptools');
 function tools(){ tl.innerHTML=PF.map(f=>`<button data-pf="${f[0]}" class="${pf===f[0]?'on':''}">${f[1]}</button>`).join(''); }
+function netsOf(x){ const post=POSTS.find(q=>q.fecha===x.d), nk=x.type==='img'?'img':'vid'; const n=(post?PUBS(post).map(b=>b[2]):[]).filter(m=>SIZE_BY[nk][m]); return n.length?n:['Instagram']; }
 function render(){
   const L=document.getElementById('plist'); L.innerHTML='';
   DAYS.forEach(x=>{ if(DROPD.has(x.d)) return; if(pf!=='all'&&x.type!==pf) return;
     let h=`<div class="hd"><span class="dt">${esc(x.d)}</span><h3>${esc(x.title)}</h3></div><div style="margin:6px 0"><span class="ptag ${x.type}">${LAB[x.type]}</span><span class="ptag">${esc(x.dow)}</span><span class="ptag">${esc(x.svc)}</span></div>`;
-    x.prompts.forEach((p,i)=>{ const k=x.id+'_'+i; const on=!!state['gen-'+k];
-      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(k,x,p))}</pre></div>`; });
+    const nets=netsOf(x);
+    x.prompts.forEach((p,i)=>{ nets.forEach(n=>{ const k=x.id+'_'+i+'_'+n.replace(/ /g,''); const on=!!state['gen-'+k];
+      h+=`<div class="pp"><div class="pt"><span class="pl">${esc(p.l)} · ${esc(n)}</span><div class="bt"><label><input type="checkbox" data-k="gen-${k}" ${on?'checked':''}> Generado</label><button type="button" class="cb" data-cp="${k}">Copiar prompt</button></div></div><pre id="pp_${k}">${esc(compose(x.id+'_'+i,x,p,n))}</pre></div>`; }); });
     if(x.type==='vid'||x.type==='reel') h+=`<p style="font-size:13px;margin:8px 0 0;color:var(--mute)"><b>Tamaño:</b> ${esc(SIZE_VID_NOTE.replace('Tamaño de salida del video: ',''))}</p>`;
     if(x.shots) h+=`<ul class="dots">${x.shots.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`;
     if(x.type==='rev') h+=`<p style="font-size:13.5px;margin:8px 0 0"><b>Gancho:</b> ${esc(x.overlay)}</p><p style="font-size:13.5px;margin:4px 0 0">El prompt de esta pieza está en la sección <a href="#revs">Serie «What our clients say»</a>.</p>`;
@@ -974,9 +979,9 @@ function render(){
     const c=document.createElement('article'); c.className='pcard'; c.innerHTML=h; L.appendChild(c); });
   count();
 }
-function count(){ let t=0,d=0; DAYS.filter(x=>!DROPD.has(x.d)).forEach(x=>x.prompts.forEach((p,i)=>{t++; if(state['gen-'+x.id+'_'+i])d++;}));
+function count(){ let t=0,d=0; DAYS.filter(x=>!DROPD.has(x.d)).forEach(x=>x.prompts.forEach((p,i)=>netsOf(x).forEach(n=>{t++; if(state['gen-'+x.id+'_'+i+'_'+n.replace(/ /g,'')])d++;})));
   document.getElementById('ptxt').textContent=d+'/'+t; document.getElementById('pbar').style.width=(t?d/t*100:0)+'%'; }
-window.paintPrompts=count; window.KN={DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,SIZE:SIZE_VID_NOTE};
+window.paintPrompts=count; window.KN={DAYS:DAYS,REVIEWS:REVIEWS,compose:compose,SIZE:SIZE_VID_NOTE,SZ:SIZE_BY};
 document.getElementById('pint').innerHTML=INTERVIEWS.map(i=>`<div class="card"><h3>${esc(i.t)}</h3><p style="color:var(--mute)">${esc(i.who)}</p><ul class="dots">${i.q.map(q=>`<li>${esc(q)}</li>`).join('')}</ul></div>`).join('');
 
 function renderRev(){
